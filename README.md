@@ -1,36 +1,44 @@
-# The Four Agreements — SKOS Controlled Vocabulary
+# Vocabulaire SKOS des Cinq Accords toltèques
 
-A SKOS/Turtle controlled vocabulary covering the principal concepts of
-Don Miguel Ruiz's *The Four Agreements: A Practical Guide to Personal
-Freedom* (Amber-Allen, 1997), grounded in the Toltec wisdom tradition.
+Vocabulaire SKOS / Turtle couvrant les concepts principaux du corpus
+toltèque de Don Miguel Ruiz : *Les Quatre Accords toltèques* (1997),
+*La Maîtrise de l'amour* (1999), *La Voix de la connaissance* (2004)
+et *Le Cinquième Accord* (2010).
 
-## Contents
+## Contenu
 
-- [`four-agreements.ttl`](./four-agreements.ttl) — the vocabulary in
-  Turtle syntax, ready for any SKOS-aware tool (Protégé, Skosmos,
-  VocBench, rdflib, …).
+- [`four-agreements.ttl`](./four-agreements.ttl) — le vocabulaire en
+  syntaxe Turtle, prêt pour tout outil compatible SKOS (Protégé,
+  Skosmos, VocBench, rdflib, …).
+- [`validate.py`](./validate.py) — script de validation locale qui
+  vérifie toutes les invariants structurels.
 
-## At a glance
+## Vue d'ensemble
 
-- **5 top concepts**: `FourAgreements`, `ToltecWisdom`,
-  `DreamOfThePlanet`, `MentalAntagonists`, `PathToPersonalFreedom`
-- **58 concepts** with formal `skos:definition`, illustrative
-  `skos:example`s, and English/Spanish `skos:altLabel`s
-- Hierarchical `skos:broader` / `skos:narrower` relationships and
-  cross-cutting `skos:related` links
-- **9 collections**, including two `skos:OrderedCollection`s for the
-  four agreements and the three Toltec masteries
+- **4 concepts de tête** : `FondementsTolteques`, `LesCinqAccords`,
+  `ConditionnementDeLEsprit`, `VoieDeLaLibertePersonnelle`.
+- **78 concepts** au total, chacun avec définition formelle (FR + EN),
+  exemples illustratifs et étiquettes alternatives.
+- **Trilingue** : français (langue principale), anglais et espagnol
+  (lorsque le terme existe naturellement dans le corpus de Ruiz).
+- **3 sites de polyhiérarchie** : `Parole`, `Impeccabilite`,
+  `TroisMaitrises`.
+- **6 collections** : 2 ordonnées + 4 thématiques.
 
-## Validate
+## Validation
 
 ```sh
-python3 -c "from rdflib import Graph; g = Graph(); g.parse('four-agreements.ttl', format='turtle'); print(len(g), 'triples')"
+pip install -r requirements.txt
+python3 validate.py
 ```
+
+La sortie attendue se termine par `ALL CHECKS PASSED`.
 
 ## Source
 
-Ruiz, Don Miguel. *The Four Agreements: A Practical Guide to Personal
-Freedom*. Amber-Allen Publishing, 1997.
+Ruiz, Don Miguel. *Les Quatre Accords toltèques*. Éditions Jouvence,
+1999 (édition originale : Amber-Allen Publishing, 1997).
 
-The vocabulary is a structured representation of concepts found in the
-book; it is not a substitute for reading the book itself.
+Le vocabulaire est une représentation structurée des concepts de
+l'œuvre de Ruiz ; il ne se substitue pas à la lecture des livres
+eux-mêmes.
