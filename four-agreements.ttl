@@ -40,7 +40,16 @@ fa:FondementsTolteques a skos:Concept ;
                       "Teachings preserved by lineages associated with the sacred site of Teotihuacan."@en ;
     dct:source        "Ruiz, Les Quatre Accords toltèques, 1997, introduction" ;
     skos:topConceptOf fa:Schema ;
-    skos:inScheme     fa:Schema .
+    skos:inScheme     fa:Schema ;
+    skos:narrower     fa:Toltec ,
+                      fa:Nagual ,
+                      fa:Tonal ,
+                      fa:Teotihuacan ,
+                      fa:GuerrierSpirituel ,
+                      fa:Intention ,
+                      fa:ArbreDeVie ,
+                      fa:ArbreDeLaConnaissance ,
+                      fa:TroisMaitrises .
 
 
 fa:LesCinqAccords a skos:Concept ;
@@ -83,4 +92,197 @@ fa:VoieDeLaLibertePersonnelle a skos:Concept ;
                       "The capacity to choose one's response to events rather than reacting from inherited fear."@en ;
     dct:source        "Ruiz, Les Quatre Accords toltèques, 1997, ch. 8" ;
     skos:topConceptOf fa:Schema ;
-    skos:inScheme     fa:Schema .
+    skos:inScheme     fa:Schema ;
+    skos:narrower     fa:TroisMaitrises .
+
+
+#################################################################
+#  FONDEMENTS TOLTÈQUES — narrower of fa:FondementsTolteques
+#################################################################
+
+fa:Toltec a skos:Concept ;
+    skos:prefLabel  "Toltèque"@fr ,
+                    "Toltec"@en ,
+                    "Tolteca"@es ;
+    skos:altLabel   "Femme ou homme de connaissance"@fr ,
+                    "Woman or Man of Knowledge"@en ;
+    skos:definition "Personne de connaissance qui, dans l'usage de Ruiz, explore et préserve la sagesse spirituelle des anciens, indépendamment de toute appartenance ethnique stricte."@fr ,
+                    "A person of knowledge who, in Ruiz's usage, explores and preserves the spiritual wisdom of the ancients, independent of any strict ethnic affiliation."@en ;
+    skos:example    "Don Miguel Ruiz se présente lui-même comme un toltèque de la lignée des Chevaliers de l'Aigle."@fr ,
+                    "Don Miguel Ruiz presents himself as a Toltec of the Eagle Knight lineage."@en ;
+    skos:scopeNote  "Ruiz utilise « toltèque » pour désigner une voie de conscience plutôt qu'un peuple historique."@fr ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, introduction" ;
+    skos:broader    fa:FondementsTolteques ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Nagual a skos:Concept ;
+    skos:prefLabel  "Nagual"@fr ,
+                    "Nagual"@en ,
+                    "Nagual"@es ;
+    skos:altLabel   "Maître toltèque"@fr ,
+                    "Master Teacher"@en ;
+    skos:definition "Maître toltèque qui guide d'autres êtres humains vers la liberté personnelle ; désigne aussi l'aspect énergétique de la réalité, situé au-delà de la perception ordinaire."@fr ,
+                    "A Toltec master who guides other human beings toward personal freedom; also denotes the energetic aspect of reality lying beyond the field of ordinary perception."@en ;
+    skos:example    "Don Miguel Ruiz est lui-même identifié comme un nagual de la lignée des Chevaliers de l'Aigle."@fr ,
+                    "Don Miguel Ruiz himself is identified as a nagual of the Eagle Knight lineage."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, introduction" ;
+    skos:broader    fa:FondementsTolteques ;
+    skos:related    fa:Tonal ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Tonal a skos:Concept ;
+    skos:prefLabel  "Tonal"@fr ,
+                    "Tonal"@en ,
+                    "Tonal"@es ;
+    skos:altLabel   "Monde connaissable"@fr ,
+                    "Knowable World"@en ;
+    skos:definition "Aspect quotidien, ordonné et connaissable de la réalité dans la cosmologie toltèque, complémentaire du nagual et du monde des formes et des descriptions."@fr ,
+                    "The everyday, ordered and knowable aspect of reality in Toltec cosmology, complementary to the nagual and the realm of forms and descriptions."@en ;
+    skos:example    "La table devant soi, ses contours et son nom font tous partie du tonal et non du nagual."@fr ,
+                    "The table in front of one, its outline and its name, all belong to the tonal and not to the nagual."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, introduction" ;
+    skos:broader    fa:FondementsTolteques ;
+    skos:related    fa:Nagual ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Teotihuacan a skos:Concept ;
+    skos:prefLabel  "Teotihuacan"@fr ,
+                    "Teotihuacan"@en ,
+                    "Teotihuacán"@es ;
+    skos:altLabel   "Lieu où l'homme devient Dieu"@fr ,
+                    "Place Where Man Becomes God"@en ;
+    skos:definition "Cité mésoaméricaine antique présentée par Ruiz comme un site sacré d'initiation toltèque, dont il traduit le nom par « le lieu où l'homme devient Dieu »."@fr ,
+                    "Ancient Mesoamerican city presented by Ruiz as a sacred site of Toltec initiation, whose name he translates as 'the place where man becomes God'."@en ;
+    skos:example    "Le livre s'ouvre par l'évocation de Teotihuacan comme cadre symbolique de l'éveil au rêve."@fr ,
+                    "The book opens by evoking Teotihuacan as the symbolic setting of awakening to the dream."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, introduction" ;
+    skos:broader    fa:FondementsTolteques ;
+    skos:inScheme   fa:Schema .
+
+
+fa:GuerrierSpirituel a skos:Concept ;
+    skos:prefLabel  "Guerrier spirituel"@fr ,
+                    "Spiritual Warrior"@en ,
+                    "Guerrero espiritual"@es ;
+    skos:altLabel   "Guerrier de l'esprit"@fr ,
+                    "Warrior of the Spirit"@en ;
+    skos:definition "Pratiquant qui livre la bataille intérieure contre le parasite — le Juge, la Victime et le système de croyances hérité — pour reconquérir sa liberté personnelle."@fr ,
+                    "A practitioner who wages the inner battle against the parasite — the Judge, the Victim and the inherited belief system — to reclaim their personal freedom."@en ;
+    skos:example    "La pratique quotidienne de la conscience et la rupture des accords limitants forment la discipline du guerrier."@fr ,
+                    "Daily practice of awareness and the breaking of limiting agreements form the warrior's discipline."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 8" ;
+    skos:broader    fa:FondementsTolteques ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Intention a skos:Concept ;
+    skos:prefLabel  "Intention"@fr ,
+                    "Intent"@en ,
+                    "Intención"@es ;
+    skos:altLabel   "Intention toltèque"@fr ,
+                    "Toltec Intent"@en ;
+    skos:definition "Force vivante qui anime toute manifestation dans la cosmologie toltèque, identifiée à la vie elle-même et à l'amour inconditionnel par Don Miguel Ruiz."@fr ,
+                    "The living force that animates every manifestation in Toltec cosmology, identified by Don Miguel Ruiz with life itself and with unconditional love."@en ;
+    skos:example    "Aligner sa parole et ses actes sur l'intention, c'est se rendre à la vie qui agit à travers soi."@fr ,
+                    "Aligning one's word and actions with intent means surrendering to the life that acts through oneself."@en ;
+    skos:scopeNote  "Diffère du sens courant français : il ne s'agit pas d'une simple visée mentale, mais d'un principe métaphysique."@fr ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:FondementsTolteques ;
+    skos:inScheme   fa:Schema .
+
+
+fa:ArbreDeVie a skos:Concept ;
+    skos:prefLabel  "Arbre de Vie"@fr ,
+                    "Tree of Life"@en ,
+                    "Árbol de la Vida"@es ;
+    skos:definition "Image présentée par Ruiz dans La Voix de la connaissance pour désigner la perception directe de la vérité, opposée à l'Arbre de la Connaissance fait de symboles humains."@fr ,
+                    "An image presented by Ruiz in The Voice of Knowledge for the direct perception of truth, opposed to the Tree of Knowledge made of human symbols."@en ;
+    skos:example    "Voir une fleur sans la nommer ni la juger, c'est goûter au fruit de l'Arbre de Vie."@fr ,
+                    "Seeing a flower without naming or judging it is to taste the fruit of the Tree of Life."@en ;
+    dct:source      "Ruiz, La Voix de la connaissance, 2004" ;
+    skos:broader    fa:FondementsTolteques ;
+    skos:related    fa:ArbreDeLaConnaissance ;
+    skos:inScheme   fa:Schema .
+
+
+fa:ArbreDeLaConnaissance a skos:Concept ;
+    skos:prefLabel  "Arbre de la Connaissance"@fr ,
+                    "Tree of Knowledge"@en ,
+                    "Árbol del Conocimiento"@es ;
+    skos:altLabel   "Arbre des symboles"@fr ,
+                    "Tree of Symbols"@en ;
+    skos:definition "Métaphore par laquelle Ruiz désigne le système de symboles, mots et croyances par lequel les humains construisent leur réalité au lieu de la percevoir directement."@fr ,
+                    "Metaphor by which Ruiz designates the system of symbols, words and beliefs through which humans construct their reality instead of perceiving it directly."@en ;
+    skos:example    "Croire que la définition d'un mot capture la chose qu'il nomme, c'est se nourrir de l'Arbre de la Connaissance."@fr ,
+                    "Believing that a word's definition captures the thing it names is to feed on the Tree of Knowledge."@en ;
+    dct:source      "Ruiz, La Voix de la connaissance, 2004" ;
+    skos:broader    fa:FondementsTolteques ;
+    skos:related    fa:ArbreDeVie ;
+    skos:inScheme   fa:Schema .
+
+
+fa:TroisMaitrises a skos:Concept ;
+    skos:prefLabel  "Trois Maîtrises"@fr ,
+                    "Three Masteries"@en ,
+                    "Tres Maestrías"@es ;
+    skos:altLabel   "Voie toltèque de maîtrise"@fr ,
+                    "Toltec Path of Mastery"@en ;
+    skos:definition "Les trois étapes de la réalisation toltèque selon Ruiz : la Maîtrise de la conscience, la Maîtrise de la transformation et la Maîtrise de l'amour ou de l'intention."@fr ,
+                    "The three stages of Toltec attainment per Ruiz: the Mastery of Awareness, the Mastery of Transformation, and the Mastery of Love or Intent."@en ;
+    skos:example    "Un pratiquant débute par la conscience, transforme ses accords, puis aligne sa vie avec l'amour inconditionnel."@fr ,
+                    "A practitioner begins with awareness, transforms their agreements, then aligns life with unconditional love."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:FondementsTolteques ,
+                    fa:VoieDeLaLibertePersonnelle ;
+    skos:narrower   fa:MaitriseDeLaConscience ,
+                    fa:MaitriseDeLaTransformation ,
+                    fa:MaitriseDeLAmour ;
+    skos:inScheme   fa:Schema .
+
+
+fa:MaitriseDeLaConscience a skos:Concept ;
+    skos:prefLabel  "Maîtrise de la conscience"@fr ,
+                    "Mastery of Awareness"@en ,
+                    "Maestría de la conciencia"@es ;
+    skos:altLabel   "Première maîtrise"@fr ,
+                    "First Mastery"@en ;
+    skos:definition "Première maîtrise toltèque : prendre conscience de ce que l'on est réellement et du rêve dans lequel on vit, sans juger ce qui est perçu."@fr ,
+                    "First Toltec mastery: becoming aware of what one truly is and of the dream in which one lives, without judging what is perceived."@en ;
+    skos:example    "Observer ses propres pensées critiques pendant une journée sans s'identifier à elles est un exercice de cette maîtrise."@fr ,
+                    "Observing one's own critical thoughts for a day without identifying with them is an exercise of this mastery."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:TroisMaitrises ;
+    skos:inScheme   fa:Schema .
+
+
+fa:MaitriseDeLaTransformation a skos:Concept ;
+    skos:prefLabel  "Maîtrise de la transformation"@fr ,
+                    "Mastery of Transformation"@en ,
+                    "Maestría de la transformación"@es ;
+    skos:altLabel   "Deuxième maîtrise"@fr ,
+                    "Second Mastery"@en ;
+    skos:definition "Deuxième maîtrise toltèque : changer son rêve en changeant ses accords, se libérant ainsi du conditionnement reçu lors de la domestication initiale."@fr ,
+                    "Second Toltec mastery: changing one's dream by changing one's agreements, freeing oneself from the conditioning received during the initial domestication."@en ;
+    skos:example    "Reconnaître l'accord « je dois plaire pour être aimé » puis refuser de le renouveler illustre cette maîtrise."@fr ,
+                    "Recognising the agreement 'I must please to be loved' and refusing to renew it illustrates this mastery."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:TroisMaitrises ;
+    skos:inScheme   fa:Schema .
+
+
+fa:MaitriseDeLAmour a skos:Concept ;
+    skos:prefLabel  "Maîtrise de l'amour"@fr ,
+                    "Mastery of Love"@en ,
+                    "Maestría del amor"@es ;
+    skos:altLabel   "Maîtrise de l'intention"@fr ,
+                    "Mastery of Intent"@en ;
+    skos:definition "Troisième maîtrise toltèque : aligner sa vie sur l'amour inconditionnel, identifié dans l'enseignement de Ruiz à l'intention et à la vie même."@fr ,
+                    "Third Toltec mastery: aligning one's life with unconditional love, identified in Ruiz's teaching with intent and with life itself."@en ;
+    skos:example    "Aimer son partenaire sans exiger qu'il change pour mériter cet amour illustre cette maîtrise."@fr ,
+                    "Loving one's partner without demanding that they change to deserve that love illustrates this mastery."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:TroisMaitrises ;
+    skos:inScheme   fa:Schema .
