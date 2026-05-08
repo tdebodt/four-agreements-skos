@@ -1,0 +1,10 @@
+# Claude Code
+.claude/
+.claude.json
+.claude.local.json
+CLAUDE.md
+CLAUDE.local.md
+
+# Superpowers / Claude skills artifacts
+docs/superpowers/
+.superpowers/
