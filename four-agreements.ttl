@@ -1304,3 +1304,74 @@ fa:ReveDuParadis a skos:Concept ;
     skos:broader    fa:VoieDeLaLibertePersonnelle ;
     skos:related    fa:AmourInconditionnel ;
     skos:inScheme   fa:Schema .
+
+
+#################################################################
+#  COLLECTIONS
+#################################################################
+
+fa:LesCinqAccordsCollection a skos:OrderedCollection ;
+    skos:prefLabel  "Les Cinq Accords (ordonnés)"@fr ,
+                    "The Five Agreements (ordered)"@en ;
+    skos:definition "Liste ordonnée des cinq accords toltèques tels que présentés dans les livres de Don Miguel Ruiz, du premier au cinquième."@fr ,
+                    "Ordered list of the five Toltec agreements as presented in Don Miguel Ruiz's books, from first to fifth."@en ;
+    skos:memberList ( fa:PremierAccord
+                      fa:DeuxiemeAccord
+                      fa:TroisiemeAccord
+                      fa:QuatriemeAccord
+                      fa:CinquiemeAccord ) .
+
+
+fa:TroisMaitrisesCollection a skos:OrderedCollection ;
+    skos:prefLabel  "Trois Maîtrises (ordonnées)"@fr ,
+                    "Three Masteries (ordered)"@en ;
+    skos:definition "Les trois maîtrises toltèques dans leur ordre canonique d'accomplissement : conscience, transformation, amour."@fr ,
+                    "The three Toltec masteries in their canonical order of attainment: awareness, transformation, love."@en ;
+    skos:memberList ( fa:MaitriseDeLaConscience
+                      fa:MaitriseDeLaTransformation
+                      fa:MaitriseDeLAmour ) .
+
+
+fa:ConceptsCosmologiquesToltequesCollection a skos:Collection ;
+    skos:prefLabel  "Concepts cosmologiques toltèques"@fr ,
+                    "Toltec Cosmological Concepts"@en ;
+    skos:definition "Concepts fondamentaux issus de la cosmologie toltèque utilisés à travers le corpus de Ruiz : toltèque, nagual, tonal, Teotihuacan, guerrier spirituel."@fr ,
+                    "Foundational concepts from Toltec cosmology used across Ruiz's corpus: Toltec, nagual, tonal, Teotihuacan, spiritual warrior."@en ;
+    skos:member     fa:Toltec ,
+                    fa:Nagual ,
+                    fa:Tonal ,
+                    fa:Teotihuacan ,
+                    fa:GuerrierSpirituel .
+
+
+fa:ConceptsDuReveCollection a skos:Collection ;
+    skos:prefLabel  "Concepts du rêve"@fr ,
+                    "Dream Concepts"@en ;
+    skos:definition "Constellation des concepts par lesquels Ruiz décrit la réalité partagée et individuelle comme un « rêve » : planète, personnel, enfer, paradis, mitote."@fr ,
+                    "Constellation of concepts through which Ruiz describes shared and individual reality as a 'dream': planet, personal, hell, heaven, mitote."@en ;
+    skos:member     fa:ReveDeLaPlanete ,
+                    fa:RevePersonnel ,
+                    fa:ReveDeLEnfer ,
+                    fa:ReveDuParadis ,
+                    fa:Mitote .
+
+
+fa:AdversairesInterieursCollection a skos:Collection ;
+    skos:prefLabel  "Adversaires intérieurs"@fr ,
+                    "Inner Adversaries"@en ;
+    skos:definition "Figures internes qui maintiennent la souffrance dans l'esprit humain : le Juge, la Victime et le Parasite qu'ils forment ensemble."@fr ,
+                    "Internal figures that maintain suffering in the human mind: the Judge, the Victim, and the Parasite they form together."@en ;
+    skos:member     fa:Juge ,
+                    fa:Victime ,
+                    fa:Parasite .
+
+
+fa:ParolesEtMagieCollection a skos:Collection ;
+    skos:prefLabel  "Paroles et magie"@fr ,
+                    "Word and Magic"@en ;
+    skos:definition "Concepts gravitant autour du pouvoir créateur et destructeur de la parole humaine : la Parole, l'impeccabilité, la magie noire, le commérage."@fr ,
+                    "Concepts orbiting the creative and destructive power of human speech: the Word, impeccability, black magic, gossip."@en ;
+    skos:member     fa:Parole ,
+                    fa:Impeccabilite ,
+                    fa:ParoleCommeMagieNoire ,
+                    fa:Commerage .
