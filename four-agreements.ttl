@@ -49,7 +49,8 @@ fa:FondementsTolteques a skos:Concept ;
                       fa:Intention ,
                       fa:ArbreDeVie ,
                       fa:ArbreDeLaConnaissance ,
-                      fa:TroisMaitrises .
+                      fa:TroisMaitrises ,
+                      fa:Parole .
 
 
 fa:LesCinqAccords a skos:Concept ;
@@ -64,7 +65,14 @@ fa:LesCinqAccords a skos:Concept ;
                       "Adopting the five agreements as a daily practice in speech, relationships, and work."@en ;
     dct:source        "Ruiz, Les Quatre Accords toltèques, 1997 ; Le Cinquième Accord, 2010" ;
     skos:topConceptOf fa:Schema ;
-    skos:inScheme     fa:Schema .
+    skos:inScheme     fa:Schema ;
+    skos:narrower     fa:PremierAccord ,
+                      fa:DeuxiemeAccord ,
+                      fa:TroisiemeAccord ,
+                      fa:QuatriemeAccord ,
+                      fa:CinquiemeAccord ,
+                      fa:Parole ,
+                      fa:Impeccabilite .
 
 
 fa:ConditionnementDeLEsprit a skos:Concept ;
@@ -93,7 +101,8 @@ fa:VoieDeLaLibertePersonnelle a skos:Concept ;
     dct:source        "Ruiz, Les Quatre Accords toltèques, 1997, ch. 8" ;
     skos:topConceptOf fa:Schema ;
     skos:inScheme     fa:Schema ;
-    skos:narrower     fa:TroisMaitrises .
+    skos:narrower     fa:TroisMaitrises ,
+                      fa:Impeccabilite .
 
 
 #################################################################
@@ -285,4 +294,288 @@ fa:MaitriseDeLAmour a skos:Concept ;
                     "Loving one's partner without demanding that they change to deserve that love illustrates this mastery."@en ;
     dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
     skos:broader    fa:TroisMaitrises ;
+    skos:inScheme   fa:Schema .
+
+
+#################################################################
+#  LES CINQ ACCORDS — narrower of fa:LesCinqAccords (and supports)
+#################################################################
+
+fa:PremierAccord a skos:Concept ;
+    skos:prefLabel  "Premier Accord — Que votre parole soit impeccable"@fr ,
+                    "First Agreement — Be Impeccable with Your Word"@en ,
+                    "Primer Acuerdo — Sé impecable con tus palabras"@es ;
+    skos:altLabel   "Premier Accord toltèque"@fr ,
+                    "First Toltec Agreement"@en ;
+    skos:definition "Engagement à parler avec intégrité, à dire seulement ce que l'on pense, et à refuser d'utiliser la parole contre soi-même ou autrui par le mensonge ou le commérage."@fr ,
+                    "Commitment to speak with integrity, saying only what one means, and refusing to use the word against oneself or others through lies or gossip."@en ;
+    skos:example    "Refuser de répandre une rumeur sur un collègue ; refuser de se traiter de stupide après une erreur."@fr ,
+                    "Refusing to spread a rumor about a colleague; refusing to call oneself stupid after a mistake."@en ;
+    skos:scopeNote  "Considéré par Ruiz comme le plus important et le plus difficile des cinq accords."@fr ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 2" ;
+    skos:broader    fa:LesCinqAccords ;
+    skos:narrower   fa:ParoleCommeMagieNoire ,
+                    fa:Commerage ;
+    skos:inScheme   fa:Schema .
+
+
+fa:DeuxiemeAccord a skos:Concept ;
+    skos:prefLabel  "Deuxième Accord — Quoi qu'il arrive, n'en faites pas une affaire personnelle"@fr ,
+                    "Second Agreement — Don't Take Anything Personally"@en ,
+                    "Segundo Acuerdo — No te tomes nada personalmente"@es ;
+    skos:definition "Engagement à reconnaître que ce que les autres disent et font est la projection de leur propre rêve, et n'est donc pas réellement à propos de soi-même."@fr ,
+                    "Commitment to recognise that what others say and do is the projection of their own dream, and is therefore not really about oneself."@en ;
+    skos:example    "Ne pas être anéanti par la critique d'un inconnu, ni gonflé par sa flatterie."@fr ,
+                    "Not being devastated by a stranger's criticism, nor inflated by their flattery."@en ;
+    skos:scopeNote  "Confère une immunité aux opinions et aux poisons émotionnels d'autrui."@fr ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 3" ;
+    skos:broader    fa:LesCinqAccords ;
+    skos:narrower   fa:ImportancePersonnelle ,
+                    fa:ImmuniteAuxOpinions ;
+    skos:inScheme   fa:Schema .
+
+
+fa:TroisiemeAccord a skos:Concept ;
+    skos:prefLabel  "Troisième Accord — Ne faites pas de suppositions"@fr ,
+                    "Third Agreement — Don't Make Assumptions"@en ,
+                    "Tercer Acuerdo — No hagas suposiciones"@es ;
+    skos:definition "Engagement à trouver le courage de poser des questions et d'exprimer ce que l'on veut vraiment, communiquant clairement avec autrui pour éviter malentendus, tristesse et drame."@fr ,
+                    "Commitment to find the courage to ask questions and express what one really wants, communicating clearly with others to avoid misunderstandings, sadness and drama."@en ;
+    skos:example    "Demander à son partenaire ce qu'il a voulu dire plutôt que d'inventer une interprétation."@fr ,
+                    "Asking a partner what they meant rather than inventing an interpretation."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 4" ;
+    skos:broader    fa:LesCinqAccords ;
+    skos:narrower   fa:CommunicationClaire ,
+                    fa:Malentendus ,
+                    fa:Clarte ;
+    skos:inScheme   fa:Schema .
+
+
+fa:QuatriemeAccord a skos:Concept ;
+    skos:prefLabel  "Quatrième Accord — Faites toujours de votre mieux"@fr ,
+                    "Fourth Agreement — Always Do Your Best"@en ,
+                    "Cuarto Acuerdo — Haz siempre lo máximo que puedas"@es ;
+    skos:definition "Engagement à agir selon son mieux à chaque instant — ni plus ni moins — en reconnaissant que ce mieux varie selon la santé, l'humeur et l'énergie disponibles."@fr ,
+                    "Commitment to act according to one's best at every moment — no more and no less — recognising that 'best' varies with health, mood and available energy."@en ;
+    skos:example    "Travailler avec ardeur quand on a de l'énergie ; se reposer pleinement quand on est malade."@fr ,
+                    "Working diligently when energetic; resting fully when ill."@en ;
+    skos:scopeNote  "L'accord qui permet aux trois autres de s'enraciner durablement comme habitudes."@fr ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 5" ;
+    skos:broader    fa:LesCinqAccords ;
+    skos:narrower   fa:MeilleurVariable ,
+                    fa:ActionSansAttente ;
+    skos:inScheme   fa:Schema .
+
+
+fa:CinquiemeAccord a skos:Concept ;
+    skos:prefLabel  "Cinquième Accord — Soyez sceptique mais apprenez à écouter"@fr ,
+                    "Fifth Agreement — Be Skeptical, but Learn to Listen"@en ,
+                    "Quinto Acuerdo — Sé escéptico pero aprende a escuchar"@es ;
+    skos:definition "Engagement, ajouté en 2010, à mettre en doute les symboles et les histoires que les humains racontent, tout en écoutant l'intention véritable derrière la parole de l'autre."@fr ,
+                    "Commitment, added in 2010, to doubt the symbols and stories that humans tell, while listening to the true intent behind the other's word."@en ;
+    skos:example    "Écouter une opinion polémique sans la croire d'emblée et sans la rejeter d'emblée."@fr ,
+                    "Listening to a polemical opinion without believing it outright and without rejecting it outright."@en ;
+    dct:source      "Ruiz, Le Cinquième Accord, 2010" ;
+    skos:broader    fa:LesCinqAccords ;
+    skos:narrower   fa:Scepticisme ,
+                    fa:EcouteAuthentique ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Parole a skos:Concept ;
+    skos:prefLabel  "La Parole"@fr ,
+                    "The Word"@en ,
+                    "La Palabra"@es ;
+    skos:altLabel   "Le Verbe"@fr ,
+                    "The Human Word"@en ;
+    skos:definition "Pouvoir créateur de l'expression humaine — son, intention, symbole — décrit par Ruiz comme l'outil le plus puissant de l'être humain, capable d'engendrer le ciel ou l'enfer."@fr ,
+                    "The creative power of human expression — sound, intent, symbol — described by Ruiz as the most powerful tool a human being possesses, capable of creating heaven or hell."@en ;
+    skos:example    "Une remarque cruelle d'un enseignant peut s'inscrire dans l'enfant comme une croyance durable sur sa propre valeur."@fr ,
+                    "A teacher's cruel remark can lodge in a child as a lasting belief about its own worth."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 2" ;
+    skos:broader    fa:LesCinqAccords ,
+                    fa:FondementsTolteques ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Impeccabilite a skos:Concept ;
+    skos:prefLabel  "Impeccabilité"@fr ,
+                    "Impeccability"@en ,
+                    "Impecabilidad"@es ;
+    skos:altLabel   "Impeccabilité de la parole"@fr ,
+                    "Impeccability of the Word"@en ;
+    skos:definition "Action sans péché, où « péché » est compris au sens étymologique latin sine — comme tout ce que l'on dit ou fait contre soi-même, et non comme transgression morale."@fr ,
+                    "Action without sin, where 'sin' is understood in its Latin etymological sense (sine) — anything one says or does against oneself, not as moral transgression."@en ;
+    skos:example    "Tenir une promesse faite à un enfant est un acte d'impeccabilité ; se traiter d'idiot ne l'est pas."@fr ,
+                    "Keeping a promise made to a child is an act of impeccability; calling oneself an idiot is not."@en ;
+    skos:scopeNote  "Ruiz redéfinit le « péché » de manière étymologique : non pas la transgression morale, mais l'action contre soi."@fr ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 2" ;
+    skos:broader    fa:LesCinqAccords ,
+                    fa:VoieDeLaLibertePersonnelle ;
+    skos:inScheme   fa:Schema .
+
+
+fa:ParoleCommeMagieNoire a skos:Concept ;
+    skos:prefLabel  "La Parole comme magie noire"@fr ,
+                    "Word as Black Magic"@en ,
+                    "La Palabra como magia negra"@es ;
+    skos:altLabel   "Magie noire de la parole"@fr ,
+                    "Black Magic of the Word"@en ;
+    skos:definition "Mauvais usage de la parole — par mensonge, malédiction, commérage ou auto-dépréciation — qui jette des sorts de peur, de doute et de limitation sur soi ou sur autrui."@fr ,
+                    "Misuse of the word — through lies, curses, gossip or self-deprecation — that casts spells of fear, doubt and limitation upon oneself or others."@en ;
+    skos:example    "« Tu es nul en mathématiques » dit à un enfant peut devenir une croyance qui le suivra toute sa vie."@fr ,
+                    "'You are bad at maths' said to a child can become a belief that follows him for life."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 2" ;
+    skos:broader    fa:PremierAccord ;
+    skos:related    fa:Commerage ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Commerage a skos:Concept ;
+    skos:prefLabel  "Commérage"@fr ,
+                    "Gossip"@en ,
+                    "Chisme"@es ;
+    skos:altLabel   "Bavardage"@fr ,
+                    "Idle Talk"@en ;
+    skos:definition "Parole qui répand du poison émotionnel à propos d'une autre personne ; pour Ruiz, la forme la plus répandue de magie noire dans la société humaine."@fr ,
+                    "Speech that spreads emotional poison about another person; for Ruiz, the most widespread form of black magic in human society."@en ;
+    skos:example    "Critiquer un collègue absent dans une conversation de couloir transmet le poison à tous les auditeurs."@fr ,
+                    "Criticising an absent colleague in a hallway conversation transmits the poison to all listeners."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 2" ;
+    skos:broader    fa:PremierAccord ;
+    skos:related    fa:ParoleCommeMagieNoire ;
+    skos:inScheme   fa:Schema .
+
+
+fa:ImportancePersonnelle a skos:Concept ;
+    skos:prefLabel  "Importance personnelle"@fr ,
+                    "Personal Importance"@en ,
+                    "Importancia personal"@es ;
+    skos:altLabel   "Égocentrisme"@fr ,
+                    "Self-Importance"@en ;
+    skos:definition "Posture égotique qui interprète les paroles et actions d'autrui comme étant dirigées contre soi-même ; pour Ruiz, l'expression maximale de l'égoïsme."@fr ,
+                    "The egoic stance that interprets the words and actions of others as being directed against oneself; for Ruiz, the maximum expression of selfishness."@en ;
+    skos:example    "S'offusquer parce qu'un voisin n'a pas dit bonjour, en supposant qu'il nous en veut."@fr ,
+                    "Taking offense because a neighbor did not greet us, assuming they bear a grudge."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 3" ;
+    skos:broader    fa:DeuxiemeAccord ;
+    skos:inScheme   fa:Schema .
+
+
+fa:ImmuniteAuxOpinions a skos:Concept ;
+    skos:prefLabel  "Immunité aux opinions"@fr ,
+                    "Immunity to Opinions"@en ,
+                    "Inmunidad a las opiniones"@es ;
+    skos:altLabel   "Immunité émotionnelle"@fr ,
+                    "Emotional Immunity"@en ;
+    skos:definition "Posture protectrice obtenue lorsqu'on cesse de prendre les choses personnellement : les poisons émotionnels d'autrui perdent leur pouvoir sur notre état."@fr ,
+                    "Protective stance attained when one stops taking things personally: the emotional poisons of others lose their power over one's state."@en ;
+    skos:example    "Recevoir une critique acerbe sans contraction, et un éloge sans gonflement de l'ego."@fr ,
+                    "Receiving a harsh criticism without contraction, and a compliment without ego inflation."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 3" ;
+    skos:broader    fa:DeuxiemeAccord ;
+    skos:inScheme   fa:Schema .
+
+
+fa:CommunicationClaire a skos:Concept ;
+    skos:prefLabel  "Communication claire"@fr ,
+                    "Clear Communication"@en ,
+                    "Comunicación clara"@es ;
+    skos:altLabel   "Poser des questions"@fr ,
+                    "Asking Questions"@en ;
+    skos:definition "Pratique consistant à exprimer ce que l'on veut vraiment et à inviter autrui à faire de même, dissolvant les suppositions avant qu'elles ne se durcissent en drame."@fr ,
+                    "The practice of expressing what one really wants and inviting others to do the same, dissolving assumptions before they harden into drama."@en ;
+    skos:example    "Demander explicitement à son équipe les attentes du projet plutôt que de les deviner."@fr ,
+                    "Explicitly asking one's team about project expectations rather than guessing them."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 4" ;
+    skos:broader    fa:TroisiemeAccord ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Malentendus a skos:Concept ;
+    skos:prefLabel  "Malentendus"@fr ,
+                    "Misunderstandings"@en ,
+                    "Malentendidos"@es ;
+    skos:altLabel   "Confusion"@fr ,
+                    "Confusion"@en ;
+    skos:definition "Conflits et confusions naissant de l'agir sur des suppositions plutôt que de la vérification du sens à travers le dialogue avec l'autre."@fr ,
+                    "Conflicts and confusions arising from acting on assumptions rather than verifying meaning through dialogue with the other."@en ;
+    skos:example    "Une dispute déclenchée par un message lu trop vite et interprété de travers."@fr ,
+                    "An argument triggered by a message read too quickly and interpreted wrongly."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 4" ;
+    skos:broader    fa:TroisiemeAccord ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Clarte a skos:Concept ;
+    skos:prefLabel  "Clarté"@fr ,
+                    "Clarity"@en ,
+                    "Claridad"@es ;
+    skos:definition "Transparence mentale et communicative — fruit du fait de poser des questions plutôt que de supposer, et de recevoir les réponses sans déformation."@fr ,
+                    "Mental and communicative transparency — the fruit of asking questions rather than assuming, and of receiving the answers without distortion."@en ;
+    skos:example    "Reformuler ce qu'on a compris pour vérifier qu'on a bien saisi est un pas vers la clarté."@fr ,
+                    "Restating what one has understood to verify the comprehension is a step toward clarity."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 4" ;
+    skos:broader    fa:TroisiemeAccord ;
+    skos:related    fa:CommunicationClaire ;
+    skos:inScheme   fa:Schema .
+
+
+fa:MeilleurVariable a skos:Concept ;
+    skos:prefLabel  "Meilleur variable"@fr ,
+                    "Variable Best"@en ,
+                    "Mejor variable"@es ;
+    skos:altLabel   "Le mieux du moment"@fr ,
+                    "Best of the Moment"@en ;
+    skos:definition "Reconnaissance que notre « mieux » n'est pas constant mais varie d'un moment à l'autre selon la santé, les circonstances et l'énergie disponible."@fr ,
+                    "Recognition that one's 'best' is not constant but varies from moment to moment with health, circumstance and available energy."@en ;
+    skos:example    "Le mieux d'une nuit blanche n'est pas le mieux d'un matin reposé, et ni l'un ni l'autre n'appelle un jugement."@fr ,
+                    "The best of a sleepless night is not the best of a rested morning, and neither calls for self-judgment."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 5" ;
+    skos:broader    fa:QuatriemeAccord ;
+    skos:inScheme   fa:Schema .
+
+
+fa:ActionSansAttente a skos:Concept ;
+    skos:prefLabel  "Action sans attente"@fr ,
+                    "Action Without Expectation"@en ,
+                    "Acción sin expectativa"@es ;
+    skos:altLabel   "Action pour elle-même"@fr ,
+                    "Action for Its Own Sake"@en ;
+    skos:definition "Engagement dans l'action parce qu'on aime la faire plutôt qu'en vue d'une récompense — orientation qui protège la pratique du quatrième accord du jugement de soi."@fr ,
+                    "Engagement in action because one loves doing it rather than for a reward — an orientation that protects the practice of the fourth agreement from self-judgment."@en ;
+    skos:example    "Écrire un poème pour le plaisir d'écrire, sans attendre qu'il soit publié ni applaudi."@fr ,
+                    "Writing a poem for the pleasure of writing, without expecting it to be published or applauded."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 5" ;
+    skos:broader    fa:QuatriemeAccord ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Scepticisme a skos:Concept ;
+    skos:prefLabel  "Scepticisme"@fr ,
+                    "Skepticism"@en ,
+                    "Escepticismo"@es ;
+    skos:altLabel   "Doute toltèque"@fr ,
+                    "Toltec Doubt"@en ;
+    skos:definition "Refus de croire les symboles, mots et histoires comme s'ils étaient la réalité elle-même, conformément au cinquième accord ajouté en 2010 par Ruiz."@fr ,
+                    "Refusal to believe symbols, words and stories as though they were reality itself, in accordance with the fifth agreement added by Ruiz in 2010."@en ;
+    skos:example    "Recevoir une opinion polémique sans la croire d'emblée et sans la rejeter d'emblée."@fr ,
+                    "Receiving a polemical opinion without immediately believing or rejecting it."@en ;
+    dct:source      "Ruiz, Le Cinquième Accord, 2010" ;
+    skos:broader    fa:CinquiemeAccord ;
+    skos:inScheme   fa:Schema .
+
+
+fa:EcouteAuthentique a skos:Concept ;
+    skos:prefLabel  "Écoute authentique"@fr ,
+                    "Authentic Listening"@en ,
+                    "Escucha auténtica"@es ;
+    skos:altLabel   "Écouter au-delà des mots"@fr ,
+                    "Listening Beyond Words"@en ;
+    skos:definition "Capacité d'entendre l'intention véritable derrière les paroles d'autrui, en particulier lorsque ses paroles sont déformées par sa propre domestication."@fr ,
+                    "Capacity to hear the true intent behind another's words, especially when those words are distorted by the speaker's own domestication."@en ;
+    skos:example    "Comprendre que la colère d'un proche cache souvent une peur ou un besoin non exprimé."@fr ,
+                    "Understanding that a loved one's anger often hides a fear or an unexpressed need."@en ;
+    dct:source      "Ruiz, Le Cinquième Accord, 2010" ;
+    skos:broader    fa:CinquiemeAccord ;
     skos:inScheme   fa:Schema .
