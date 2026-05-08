@@ -1,0 +1,673 @@
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix fa:    <http://example.org/four-agreements/> .
+
+#################################################################
+#                       CONCEPT SCHEME
+#################################################################
+
+fa:Scheme a skos:ConceptScheme ;
+    dct:title       "The Four Agreements — Controlled Vocabulary"@en ;
+    dct:description """A SKOS controlled vocabulary covering the principal concepts of
+        Don Miguel Ruiz's 'The Four Agreements: A Practical Guide to Personal Freedom'
+        (Amber-Allen, 1997), grounded in the Toltec wisdom tradition."""@en ;
+    dct:source      "Ruiz, Don Miguel. The Four Agreements: A Practical Guide to Personal Freedom. Amber-Allen Publishing, 1997." ;
+    dct:created     "2026-05-08"^^xsd:date ;
+    dct:language    "en" ;
+    skos:hasTopConcept
+        fa:FourAgreements ,
+        fa:ToltecWisdom ,
+        fa:DreamOfThePlanet ,
+        fa:MentalAntagonists ,
+        fa:PathToPersonalFreedom .
+
+
+#################################################################
+#  TOP CONCEPT 1 — THE FOUR AGREEMENTS
+#################################################################
+
+fa:FourAgreements a skos:Concept ;
+    skos:prefLabel    "The Four Agreements"@en ;
+    skos:altLabel     "Los Cuatro Acuerdos"@es , "The Four Commitments"@en ;
+    skos:definition   "The four core personal commitments proposed by Don Miguel Ruiz as a code of conduct for transforming the personal dream and attaining personal freedom."@en ;
+    skos:scopeNote    "Top concept grouping the four practical agreements that give the book its title."@en ;
+    skos:example      "Adopting the four agreements as a daily practice in speech, relationships, and work."@en ;
+    skos:topConceptOf fa:Scheme ;
+    skos:inScheme     fa:Scheme ;
+    skos:narrower     fa:BeImpeccableWithYourWord ,
+                      fa:DontTakeAnythingPersonally ,
+                      fa:DontMakeAssumptions ,
+                      fa:AlwaysDoYourBest .
+
+
+fa:BeImpeccableWithYourWord a skos:Concept ;
+    skos:prefLabel  "Be Impeccable with Your Word"@en ;
+    skos:altLabel   "First Agreement"@en ,
+                    "Sé impecable con tus palabras"@es ,
+                    "Be Impeccable with the Word"@en ;
+    skos:definition "The agreement to speak with integrity — saying only what one means, and refusing to use the word against oneself or others through gossip, lies, or self-judgment."@en ;
+    skos:example    "Refusing to spread a rumor about a colleague; refusing to call oneself 'stupid' after a mistake; keeping a promise made to a child."@en ;
+    skos:scopeNote  "Considered by Ruiz the most important and most difficult of the four agreements to honor."@en ;
+    skos:broader    fa:FourAgreements ;
+    skos:related    fa:Word , fa:Impeccability , fa:Gossip , fa:WordAsBlackMagic ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:DontTakeAnythingPersonally a skos:Concept ;
+    skos:prefLabel  "Don't Take Anything Personally"@en ;
+    skos:altLabel   "Second Agreement"@en ,
+                    "No te tomes nada personalmente"@es ,
+                    "Take Nothing Personally"@en ;
+    skos:definition "The agreement to recognise that what others say and do is a projection of their own reality and dream, and therefore is not really about oneself."@en ;
+    skos:example    "Not feeling devastated by a stranger's criticism; not feeling validated by flattery; not internalising another person's anger."@en ;
+    skos:scopeNote  "Provides immunity to the opinions and emotional poisons of others."@en ;
+    skos:broader    fa:FourAgreements ;
+    skos:related    fa:PersonalImportance , fa:ImmunityToOpinions , fa:EmotionalPoisons ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:DontMakeAssumptions a skos:Concept ;
+    skos:prefLabel  "Don't Make Assumptions"@en ;
+    skos:altLabel   "Third Agreement"@en ,
+                    "No hagas suposiciones"@es ,
+                    "Make No Assumptions"@en ;
+    skos:definition "The agreement to find the courage to ask questions and to express what one really wants, communicating clearly to avoid misunderstandings, sadness, and drama."@en ;
+    skos:example    "Asking a partner what they meant rather than inventing an interpretation; clarifying expectations at work rather than guessing them."@en ;
+    skos:broader    fa:FourAgreements ;
+    skos:related    fa:Communication , fa:Misunderstandings , fa:Clarity ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:AlwaysDoYourBest a skos:Concept ;
+    skos:prefLabel  "Always Do Your Best"@en ;
+    skos:altLabel   "Fourth Agreement"@en ,
+                    "Haz siempre lo máximo que puedas"@es ,
+                    "Do Your Best"@en ;
+    skos:definition "The agreement to act according to one's best at every moment — no more and no less — recognising that 'best' varies depending on circumstances such as health, mood, and energy."@en ;
+    skos:example    "Working diligently when energetic; resting fully when ill; refusing self-judgment for an off day."@en ;
+    skos:scopeNote  "The agreement that allows the other three to take root as enduring habits."@en ;
+    skos:broader    fa:FourAgreements ;
+    skos:related    fa:VariableBest , fa:ActionWithoutExpectation , fa:SelfJudgment ;
+    skos:inScheme   fa:Scheme .
+
+
+#################################################################
+#  TOP CONCEPT 2 — TOLTEC WISDOM
+#################################################################
+
+fa:ToltecWisdom a skos:Concept ;
+    skos:prefLabel  "Toltec Wisdom"@en ;
+    skos:altLabel   "Toltec Tradition"@en , "Toltec Knowledge"@en , "Sabiduría tolteca"@es ;
+    skos:definition "An ancient Mesoamerican spiritual tradition presented as the source of the Four Agreements — knowledge passed down by 'women and men of knowledge' regarding the nature of reality and human freedom."@en ;
+    skos:example    "Teachings preserved by lineages associated with the sacred site of Teotihuacan."@en ;
+    skos:topConceptOf fa:Scheme ;
+    skos:inScheme   fa:Scheme ;
+    skos:narrower   fa:Toltec , fa:Nagual , fa:Tonal , fa:Teotihuacan ,
+                    fa:SpiritualWarrior , fa:ThreeMasteries .
+
+
+fa:Toltec a skos:Concept ;
+    skos:prefLabel  "Toltec"@en ;
+    skos:altLabel   "Woman or Man of Knowledge"@en , "Artist of the Spirit"@en ;
+    skos:definition "In Ruiz's usage, a person of knowledge — a 'scientist of the spirit' who explores and preserves the wisdom and practices of the ancient ones."@en ;
+    skos:scopeNote  "Ruiz uses 'Toltec' as the name of a path of awareness rather than as a strictly ethnic or historical designation."@en ;
+    skos:broader    fa:ToltecWisdom ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Nagual a skos:Concept ;
+    skos:prefLabel  "Nagual"@en ;
+    skos:altLabel   "Master Teacher"@en , "Energy Body"@en ;
+    skos:definition "A Toltec master who guides others toward personal freedom; also denotes the energetic, ineffable aspect of reality lying beyond the field of ordinary perception."@en ;
+    skos:example    "Don Miguel Ruiz himself is identified as a nagual of the Eagle Knight lineage."@en ;
+    skos:broader    fa:ToltecWisdom ;
+    skos:related    fa:Tonal ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Tonal a skos:Concept ;
+    skos:prefLabel  "Tonal"@en ;
+    skos:altLabel   "Knowable World"@en ;
+    skos:definition "In Toltec cosmology, paired with the nagual: the everyday, ordered, knowable aspect of reality — the world of forms and descriptions."@en ;
+    skos:broader    fa:ToltecWisdom ;
+    skos:related    fa:Nagual ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Teotihuacan a skos:Concept ;
+    skos:prefLabel  "Teotihuacan"@en ;
+    skos:altLabel   "City of the Gods"@en , "Place Where Man Becomes God"@en ;
+    skos:definition "The ancient Mesoamerican city presented in the book as a sacred site of Toltec initiation, whose name Ruiz translates as 'the place where man becomes God'."@en ;
+    skos:example    "Used in the book as the symbolic setting in which a student awakens to the dream and is initiated into the Toltec path."@en ;
+    skos:broader    fa:ToltecWisdom ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:SpiritualWarrior a skos:Concept ;
+    skos:prefLabel  "Spiritual Warrior"@en ;
+    skos:altLabel   "Warrior of the Spirit"@en , "Toltec Warrior"@en ;
+    skos:definition "One who engages in the inner battle against the parasite — the Judge, the Victim, and the inherited belief system — in pursuit of personal freedom."@en ;
+    skos:example    "Daily practice of awareness and breaking limiting agreements is the warrior's discipline."@en ;
+    skos:broader    fa:ToltecWisdom ;
+    skos:related    fa:Parasite , fa:WarOfControl ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:ThreeMasteries a skos:Concept ;
+    skos:prefLabel  "Three Masteries"@en ;
+    skos:altLabel   "Three Masteries of the Toltec"@en , "Toltec Path of Mastery"@en ;
+    skos:definition "The three stages of Toltec attainment: the Mastery of Awareness, the Mastery of Transformation, and the Mastery of Intent (or of Love)."@en ;
+    skos:broader    fa:ToltecWisdom ;
+    skos:narrower   fa:MasteryOfAwareness , fa:MasteryOfTransformation , fa:MasteryOfLove ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:MasteryOfAwareness a skos:Concept ;
+    skos:prefLabel  "Mastery of Awareness"@en ;
+    skos:altLabel   "First Mastery"@en ;
+    skos:definition "The first Toltec mastery: becoming aware of who and what one truly is, and of the dream in which one lives."@en ;
+    skos:broader    fa:ThreeMasteries ;
+    skos:related    fa:Awareness ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:MasteryOfTransformation a skos:Concept ;
+    skos:prefLabel  "Mastery of Transformation"@en ;
+    skos:altLabel   "Second Mastery"@en , "Mastery of Change"@en ;
+    skos:definition "The second Toltec mastery: changing one's dream by changing one's agreements, freeing oneself from the conditioning of domestication."@en ;
+    skos:broader    fa:ThreeMasteries ;
+    skos:related    fa:BreakingAgreements ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:MasteryOfLove a skos:Concept ;
+    skos:prefLabel  "Mastery of Love"@en ;
+    skos:altLabel   "Third Mastery"@en , "Mastery of Intent"@en ;
+    skos:definition "The third Toltec mastery: aligning oneself with the unconditional love which, in Toltec teaching, is identified with intent and with life itself."@en ;
+    skos:broader    fa:ThreeMasteries ;
+    skos:related    fa:UnconditionalLove ;
+    skos:inScheme   fa:Scheme .
+
+
+#################################################################
+#  TOP CONCEPT 3 — THE DREAM OF THE PLANET
+#################################################################
+
+fa:DreamOfThePlanet a skos:Concept ;
+    skos:prefLabel  "Dream of the Planet"@en ;
+    skos:altLabel   "Collective Dream"@en , "Dream of Society"@en , "Sueño del planeta"@es ;
+    skos:definition "The collective hallucination of human society — the totality of rules, beliefs, laws, religions, cultures, governments, and ways of being that humans share and continually reinforce."@en ;
+    skos:example    "Cultural norms about beauty, success, gender roles, money, or what counts as 'normal' behaviour."@en ;
+    skos:topConceptOf fa:Scheme ;
+    skos:inScheme   fa:Scheme ;
+    skos:narrower   fa:PersonalDream , fa:Domestication , fa:BookOfLaw ,
+                    fa:Mitote , fa:DreamOfHell , fa:DreamOfHeaven ,
+                    fa:PunishmentAndReward .
+
+
+fa:PersonalDream a skos:Concept ;
+    skos:prefLabel  "Personal Dream"@en ;
+    skos:altLabel   "Dream of the Individual"@en , "Dream of Your Life"@en ;
+    skos:definition "The individual perception of reality each person constructs — a personal dream nested within the larger dream of the planet."@en ;
+    skos:example    "Two siblings raised in the same household nonetheless inhabit different personal dreams."@en ;
+    skos:broader    fa:DreamOfThePlanet ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Domestication a skos:Concept ;
+    skos:prefLabel  "Domestication"@en ;
+    skos:altLabel   "Domestication of Humans"@en , "Taming"@en , "Domesticación"@es ;
+    skos:definition "The process by which children are conditioned, through systems of punishment and reward, to adopt the beliefs, opinions, and agreements of their family and society."@en ;
+    skos:example    "A child learning to seek approval to avoid punishment, eventually internalising the punisher as the inner Judge."@en ;
+    skos:broader    fa:DreamOfThePlanet ;
+    skos:related    fa:PunishmentAndReward , fa:BookOfLaw , fa:BeliefSystem ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:BookOfLaw a skos:Concept ;
+    skos:prefLabel  "Book of Law"@en ;
+    skos:altLabel   "Inner Book of Law"@en , "Personal Book of Law"@en ;
+    skos:definition "The internal code of beliefs and rules each individual carries — the totality of agreements that govern judgment of self and world."@en ;
+    skos:example    "A silent rule such as 'I must never show weakness' that quietly shapes every relationship."@en ;
+    skos:broader    fa:DreamOfThePlanet ;
+    skos:related    fa:BeliefSystem , fa:Judge ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Mitote a skos:Concept ;
+    skos:prefLabel  "Mitote"@en ;
+    skos:altLabel   "Fog of the Mind"@en , "Mind Chatter"@en ;
+    skos:definition "The chaotic noise of the human mind, likened by Ruiz to a thousand voices speaking at once in a marketplace, which prevents clear perception of reality."@en ;
+    skos:scopeNote  "From the Nahuatl word for a riotous gathering."@en ;
+    skos:broader    fa:DreamOfThePlanet ;
+    skos:related    fa:Awareness ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:DreamOfHell a skos:Concept ;
+    skos:prefLabel  "Dream of Hell"@en ;
+    skos:altLabel   "Hell on Earth"@en , "Sueño del infierno"@es ;
+    skos:definition "A state of life dominated by fear, suffering, judgment, drama, and emotional poisons — the result of living in agreement with the parasite."@en ;
+    skos:example    "A household ruled by criticism, jealousy, and chronic resentment."@en ;
+    skos:broader    fa:DreamOfThePlanet ;
+    skos:related    fa:DreamOfHeaven , fa:Fear , fa:EmotionalPoisons ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:DreamOfHeaven a skos:Concept ;
+    skos:prefLabel  "Dream of Heaven"@en ;
+    skos:altLabel   "Heaven on Earth"@en , "New Dream"@en , "Sueño del cielo"@es ;
+    skos:definition "A state of life rooted in love, joy, and freedom — the fruit of breaking domesticated agreements and living the four agreements."@en ;
+    skos:example    "Relationships in which difference can be voiced without fear of punishment."@en ;
+    skos:broader    fa:DreamOfThePlanet ;
+    skos:related    fa:DreamOfHell , fa:UnconditionalLove , fa:PersonalFreedom ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:PunishmentAndReward a skos:Concept ;
+    skos:prefLabel  "System of Punishment and Reward"@en ;
+    skos:altLabel   "Punishment-Reward System"@en ;
+    skos:definition "The dual mechanism through which children are domesticated: punishment for nonconformity and reward for compliance with the dream of the planet."@en ;
+    skos:example    "A child praised for obedience and shamed for disagreement learns to suppress its own perception."@en ;
+    skos:broader    fa:DreamOfThePlanet ;
+    skos:related    fa:Domestication ;
+    skos:inScheme   fa:Scheme .
+
+
+#################################################################
+#  TOP CONCEPT 4 — MENTAL ANTAGONISTS
+#################################################################
+
+fa:MentalAntagonists a skos:Concept ;
+    skos:prefLabel  "Mental Antagonists"@en ;
+    skos:altLabel   "Inner Adversaries"@en ;
+    skos:definition "The internalised agents that perpetuate suffering within the human mind: the Judge, the Victim, the composite Parasite they together form, and the emotions and beliefs that feed them."@en ;
+    skos:topConceptOf fa:Scheme ;
+    skos:inScheme   fa:Scheme ;
+    skos:narrower   fa:Parasite , fa:Judge , fa:Victim ,
+                    fa:BeliefSystem , fa:EmotionalPoisons , fa:Fear .
+
+
+fa:Parasite a skos:Concept ;
+    skos:prefLabel  "Parasite"@en ;
+    skos:altLabel   "Inner Parasite"@en , "Mental Parasite"@en , "Parásito"@es ;
+    skos:definition "A composite inner entity formed by the Judge, the Victim, and the belief system — it feeds on negative emotions and keeps the mind in suffering."@en ;
+    skos:example    "A persistent inner narrative that, after every minor mistake, recycles old wounds into fresh self-attack."@en ;
+    skos:broader    fa:MentalAntagonists ;
+    skos:related    fa:Judge , fa:Victim , fa:BeliefSystem ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Judge a skos:Concept ;
+    skos:prefLabel  "The Judge"@en ;
+    skos:altLabel   "Inner Judge"@en , "Inner Critic"@en , "El Juez"@es ;
+    skos:definition "The internalised voice that constantly evaluates, condemns, and punishes oneself and others according to the Book of Law."@en ;
+    skos:example    "The relentless inner commentary that says 'you should have known better' after a small mistake."@en ;
+    skos:broader    fa:MentalAntagonists ;
+    skos:related    fa:Victim , fa:BookOfLaw , fa:SelfJudgment ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Victim a skos:Concept ;
+    skos:prefLabel  "The Victim"@en ;
+    skos:altLabel   "Inner Victim"@en , "La Víctima"@es ;
+    skos:definition "The aspect of self that accepts blame, suffering, and shame from the Judge, perpetually feeling unworthy or 'not good enough'."@en ;
+    skos:example    "The chronic inner sense that one does not deserve happiness."@en ;
+    skos:broader    fa:MentalAntagonists ;
+    skos:related    fa:Judge , fa:Shame ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:BeliefSystem a skos:Concept ;
+    skos:prefLabel  "Belief System"@en ;
+    skos:altLabel   "System of Beliefs"@en ;
+    skos:definition "The set of agreements one has accepted as truth — the substrate that makes the operations of the Judge and the Victim possible."@en ;
+    skos:broader    fa:MentalAntagonists ;
+    skos:related    fa:BookOfLaw , fa:Domestication , fa:Faith ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:EmotionalPoisons a skos:Concept ;
+    skos:prefLabel  "Emotional Poisons"@en ;
+    skos:altLabel   "Emotional Venom"@en , "Veneno emocional"@es ;
+    skos:definition "Negative emotions — anger, jealousy, envy, sadness, hate — that the parasite feeds on and that humans frequently transmit to one another, in Ruiz's terms 'casting spells'."@en ;
+    skos:example    "A spiteful comment that wounds another and 'infects' them with the same poison they will later spread further."@en ;
+    skos:broader    fa:MentalAntagonists ;
+    skos:narrower   fa:Anger , fa:Jealousy , fa:Envy , fa:Sadness , fa:Hate ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Anger a skos:Concept ;
+    skos:prefLabel  "Anger"@en ;
+    skos:definition "An emotional poison arising from fear, frustration, and unmet expectations."@en ;
+    skos:broader    fa:EmotionalPoisons ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Jealousy a skos:Concept ;
+    skos:prefLabel  "Jealousy"@en ;
+    skos:definition "An emotional poison rooted in fear of loss or insufficiency."@en ;
+    skos:broader    fa:EmotionalPoisons ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Envy a skos:Concept ;
+    skos:prefLabel  "Envy"@en ;
+    skos:definition "An emotional poison rooted in comparison and a sense of personal lack."@en ;
+    skos:broader    fa:EmotionalPoisons ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Sadness a skos:Concept ;
+    skos:prefLabel  "Sadness"@en ;
+    skos:definition "An emotional poison often produced by unmet expectations and unspoken assumptions."@en ;
+    skos:broader    fa:EmotionalPoisons ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Hate a skos:Concept ;
+    skos:prefLabel  "Hate"@en ;
+    skos:definition "A concentrated emotional poison; for Ruiz, a sustained agreement to spread fear."@en ;
+    skos:broader    fa:EmotionalPoisons ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Fear a skos:Concept ;
+    skos:prefLabel  "Fear"@en ;
+    skos:altLabel   "Miedo"@es ;
+    skos:definition "The dominant emotion of the dream of hell; in Toltec teaching, opposed to love as one of the two fundamental orientations of life."@en ;
+    skos:broader    fa:MentalAntagonists ;
+    skos:related    fa:Love , fa:DreamOfHell ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Shame a skos:Concept ;
+    skos:prefLabel  "Shame"@en ;
+    skos:definition "The Victim's chronic sense of being unworthy or 'not good enough', as judged by the Book of Law."@en ;
+    skos:related    fa:Victim , fa:Judge ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:SelfJudgment a skos:Concept ;
+    skos:prefLabel  "Self-Judgment"@en ;
+    skos:altLabel   "Self-Punishment"@en , "Self-Criticism"@en ;
+    skos:definition "The Judge turned upon oneself, often more relentless than any external punishment for the same offense."@en ;
+    skos:related    fa:Judge , fa:Impeccability ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:WarOfControl a skos:Concept ;
+    skos:prefLabel  "War of Control"@en ;
+    skos:altLabel   "Inner War"@en ;
+    skos:definition "The ongoing inner conflict between the parasite and the spiritual warrior over the direction and authorship of one's life."@en ;
+    skos:related    fa:SpiritualWarrior , fa:Parasite ;
+    skos:inScheme   fa:Scheme .
+
+
+#################################################################
+#  TOP CONCEPT 5 — PATH TO PERSONAL FREEDOM
+#################################################################
+
+fa:PathToPersonalFreedom a skos:Concept ;
+    skos:prefLabel  "Path to Personal Freedom"@en ;
+    skos:altLabel   "Toltec Path"@en , "Way of the Warrior"@en , "Camino a la libertad personal"@es ;
+    skos:definition "The process of recovering one's authentic self by breaking the limiting agreements of domestication and adopting agreements rooted in love and truth."@en ;
+    skos:topConceptOf fa:Scheme ;
+    skos:inScheme   fa:Scheme ;
+    skos:narrower   fa:Awareness , fa:BreakingAgreements , fa:Forgiveness ,
+                    fa:InitiationOfTheDead , fa:UnconditionalLove ,
+                    fa:PersonalFreedom , fa:Impeccability , fa:Faith ,
+                    fa:Love , fa:Word .
+
+
+fa:Awareness a skos:Concept ;
+    skos:prefLabel  "Awareness"@en ;
+    skos:altLabel   "Conscious Awareness"@en , "Seeing"@en , "Conciencia"@es ;
+    skos:definition "The capacity to perceive reality directly, without the distorting filter of one's domesticated dream — the first step toward freedom."@en ;
+    skos:example    "Catching oneself making an assumption mid-thought, before it hardens into a judgment."@en ;
+    skos:broader    fa:PathToPersonalFreedom ;
+    skos:related    fa:MasteryOfAwareness , fa:Mitote ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:BreakingAgreements a skos:Concept ;
+    skos:prefLabel  "Breaking Old Agreements"@en ;
+    skos:altLabel   "Releasing Agreements"@en , "Dissolving Agreements"@en ;
+    skos:definition "The deliberate dissolution of fear-based agreements adopted through domestication, reclaiming the personal power they had bound."@en ;
+    skos:example    "Recognising the agreement 'I am not lovable' and refusing to renew it."@en ;
+    skos:broader    fa:PathToPersonalFreedom ;
+    skos:related    fa:Domestication , fa:MasteryOfTransformation ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Forgiveness a skos:Concept ;
+    skos:prefLabel  "Forgiveness"@en ;
+    skos:altLabel   "Perdón"@es ;
+    skos:definition "The act of releasing emotional wounds and resentments toward oneself and others — recognised in the book as essential to healing the parasite."@en ;
+    skos:example    "Forgiving a parent's domestication so that one no longer reproduces it inwardly."@en ;
+    skos:broader    fa:PathToPersonalFreedom ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:InitiationOfTheDead a skos:Concept ;
+    skos:prefLabel  "Initiation of the Dead"@en ;
+    skos:altLabel   "Death as Teacher"@en , "Iniciación de los muertos"@es ;
+    skos:definition "A Toltec contemplative practice in which one lives as if the old self has died, allowing a new self to be born free of past agreements."@en ;
+    skos:example    "Meditating on one's own death so that the trivialities of personal importance lose their grip."@en ;
+    skos:broader    fa:PathToPersonalFreedom ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:UnconditionalLove a skos:Concept ;
+    skos:prefLabel  "Unconditional Love"@en ;
+    skos:altLabel   "Pure Love"@en , "Love Without Conditions"@en , "Amor incondicional"@es ;
+    skos:definition "Love offered without expectation, judgment, or demand — in Toltec teaching, identified with intent and with life itself."@en ;
+    skos:broader    fa:PathToPersonalFreedom ;
+    skos:related    fa:MasteryOfLove , fa:Love , fa:Fear ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Love a skos:Concept ;
+    skos:prefLabel  "Love"@en ;
+    skos:altLabel   "Amor"@es ;
+    skos:definition "In Toltec teaching, the fundamental orientation of life — opposed to fear, and identified with intent."@en ;
+    skos:broader    fa:PathToPersonalFreedom ;
+    skos:related    fa:Fear , fa:UnconditionalLove ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:PersonalFreedom a skos:Concept ;
+    skos:prefLabel  "Personal Freedom"@en ;
+    skos:altLabel   "Freedom"@en , "Liberation"@en , "Libertad personal"@es ;
+    skos:definition "The state of living free from the dictates of the parasite and the limiting agreements of domestication — the goal of practising the four agreements."@en ;
+    skos:example    "The capacity to choose one's response to events rather than reacting from inherited fear."@en ;
+    skos:broader    fa:PathToPersonalFreedom ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Impeccability a skos:Concept ;
+    skos:prefLabel  "Impeccability"@en ;
+    skos:altLabel   "Impeccability of the Word"@en , "Impecabilidad"@es ;
+    skos:definition "Being without sin — where 'sin' (from Latin sine, 'against') means anything one does or says against oneself."@en ;
+    skos:scopeNote  "Ruiz redefines 'sin' etymologically as action against oneself, recasting impeccability as self-coherence rather than moral perfection."@en ;
+    skos:broader    fa:PathToPersonalFreedom ;
+    skos:related    fa:BeImpeccableWithYourWord , fa:Word ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Faith a skos:Concept ;
+    skos:prefLabel  "Faith"@en ;
+    skos:altLabel   "Fe"@es ;
+    skos:definition "The power of belief that anchors agreements in place; reclaimed from limiting agreements, it can be redirected toward life-affirming ones."@en ;
+    skos:broader    fa:PathToPersonalFreedom ;
+    skos:related    fa:BeliefSystem ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Word a skos:Concept ;
+    skos:prefLabel  "The Word"@en ;
+    skos:altLabel   "La Palabra"@es , "Human Word"@en ;
+    skos:definition "The creative power of human expression — sound, intent, and symbol — described in the book as the most powerful tool a human being possesses, capable of creating either heaven or hell."@en ;
+    skos:scopeNote  "Echoes the biblical 'In the beginning was the Word'; in Ruiz, the word is human magic that shapes reality through agreement."@en ;
+    skos:broader    fa:PathToPersonalFreedom ;
+    skos:related    fa:BeImpeccableWithYourWord , fa:WordAsBlackMagic , fa:Impeccability ;
+    skos:inScheme   fa:Scheme .
+
+
+#################################################################
+#  SUPPORTING CONCEPTS (cross-cutting)
+#################################################################
+
+fa:WordAsBlackMagic a skos:Concept ;
+    skos:prefLabel  "Word as Black Magic"@en ;
+    skos:altLabel   "Black Magic of the Word"@en , "Spell-Casting"@en ;
+    skos:definition "The misuse of the word — through gossip, lies, curses, or self-deprecating speech — that casts spells of fear, doubt, and limitation on others or oneself."@en ;
+    skos:example    "A teacher's careless cruel remark that lodges in a child as a lifelong belief about its worth."@en ;
+    skos:related    fa:BeImpeccableWithYourWord , fa:Gossip , fa:Word ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Gossip a skos:Concept ;
+    skos:prefLabel  "Gossip"@en ;
+    skos:altLabel   "Idle Talk"@en , "Chisme"@es ;
+    skos:definition "Speech that spreads emotional poison about another person; for Ruiz, the most pervasive form of black magic in human society."@en ;
+    skos:related    fa:WordAsBlackMagic , fa:EmotionalPoisons , fa:BeImpeccableWithYourWord ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:PersonalImportance a skos:Concept ;
+    skos:prefLabel  "Personal Importance"@en ;
+    skos:altLabel   "Self-Importance"@en , "Taking Things Personally"@en , "Importancia personal"@es ;
+    skos:definition "The egoic stance that interprets others' words and actions as being about oneself — described by Ruiz as the maximum expression of selfishness."@en ;
+    skos:related    fa:DontTakeAnythingPersonally ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:ImmunityToOpinions a skos:Concept ;
+    skos:prefLabel  "Immunity to Opinions"@en ;
+    skos:altLabel   "Emotional Immunity"@en ;
+    skos:definition "The protective stance attained by not taking things personally: the emotional poisons of others lose their power to affect one's state."@en ;
+    skos:example    "Receiving harsh feedback without contraction; receiving praise without inflation."@en ;
+    skos:related    fa:DontTakeAnythingPersonally ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Communication a skos:Concept ;
+    skos:prefLabel  "Clear Communication"@en ;
+    skos:altLabel   "Asking Questions"@en , "Speaking Plainly"@en ;
+    skos:definition "The practice of expressing what one really wants and inviting others to do the same — dissolving assumptions before they harden into drama."@en ;
+    skos:related    fa:DontMakeAssumptions , fa:Clarity ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Misunderstandings a skos:Concept ;
+    skos:prefLabel  "Misunderstandings"@en ;
+    skos:altLabel   "Confusion"@en ;
+    skos:definition "Conflicts and confusions arising from acting on assumptions rather than verifying meaning through dialogue."@en ;
+    skos:related    fa:DontMakeAssumptions , fa:Communication ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:Clarity a skos:Concept ;
+    skos:prefLabel  "Clarity"@en ;
+    skos:altLabel   "Claridad"@es ;
+    skos:definition "Mental and communicative transparency — the fruit of asking questions instead of assuming."@en ;
+    skos:related    fa:DontMakeAssumptions , fa:Communication ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:VariableBest a skos:Concept ;
+    skos:prefLabel  "Variable Best"@en ;
+    skos:altLabel   "Changing Best"@en , "Best of the Moment"@en ;
+    skos:definition "The recognition that one's 'best' is not constant but varies with health, circumstance, and energy from one moment to the next."@en ;
+    skos:example    "The 'best' of a sleepless night is not the same as the 'best' of a rested morning, and neither demands self-judgment."@en ;
+    skos:related    fa:AlwaysDoYourBest ;
+    skos:inScheme   fa:Scheme .
+
+
+fa:ActionWithoutExpectation a skos:Concept ;
+    skos:prefLabel  "Action Without Expectation"@en ;
+    skos:altLabel   "Action for Its Own Sake"@en ;
+    skos:definition "Engaging in action because one loves to do it rather than for a reward — the orientation that protects 'always do your best' from collapsing into self-judgment."@en ;
+    skos:related    fa:AlwaysDoYourBest ;
+    skos:inScheme   fa:Scheme .
+
+
+#################################################################
+#                       COLLECTIONS
+#################################################################
+
+fa:FourAgreementsCollection a skos:OrderedCollection ;
+    rdfs:label      "The Four Agreements (ordered)"@en ;
+    skos:prefLabel  "The Four Agreements (ordered)"@en ;
+    skos:definition "An ordered list of the four agreements as presented in the book."@en ;
+    skos:memberList ( fa:BeImpeccableWithYourWord
+                      fa:DontTakeAnythingPersonally
+                      fa:DontMakeAssumptions
+                      fa:AlwaysDoYourBest ) .
+
+
+fa:ThreeMasteriesCollection a skos:OrderedCollection ;
+    rdfs:label      "Three Toltec Masteries (ordered)"@en ;
+    skos:prefLabel  "Three Toltec Masteries (ordered)"@en ;
+    skos:definition "The three Toltec masteries in their canonical order of attainment."@en ;
+    skos:memberList ( fa:MasteryOfAwareness
+                      fa:MasteryOfTransformation
+                      fa:MasteryOfLove ) .
+
+
+fa:EmotionalPoisonsCollection a skos:Collection ;
+    rdfs:label      "Emotional Poisons"@en ;
+    skos:prefLabel  "Emotional Poisons"@en ;
+    skos:definition "Common negative emotions identified by Ruiz as 'food' for the parasite."@en ;
+    skos:member     fa:Anger , fa:Jealousy , fa:Envy , fa:Sadness , fa:Hate .
+
+
+fa:InnerAdversariesCollection a skos:Collection ;
+    rdfs:label      "Inner Adversaries"@en ;
+    skos:prefLabel  "Inner Adversaries"@en ;
+    skos:definition "The internal figures that maintain suffering: the Judge, the Victim, and the composite Parasite."@en ;
+    skos:member     fa:Judge , fa:Victim , fa:Parasite .
+
+
+fa:ToltecCosmologyCollection a skos:Collection ;
+    rdfs:label      "Toltec Cosmological Concepts"@en ;
+    skos:prefLabel  "Toltec Cosmological Concepts"@en ;
+    skos:definition "Core terms drawn from Toltec cosmology and used throughout the book."@en ;
+    skos:member     fa:Nagual , fa:Tonal , fa:Toltec , fa:Teotihuacan , fa:SpiritualWarrior .
+
+
+fa:DreamConceptsCollection a skos:Collection ;
+    rdfs:label      "Dream Concepts"@en ;
+    skos:prefLabel  "Dream Concepts"@en ;
+    skos:definition "The constellation of concepts in which Ruiz describes shared and individual reality as a 'dream'."@en ;
+    skos:member     fa:DreamOfThePlanet , fa:PersonalDream ,
+                    fa:DreamOfHell , fa:DreamOfHeaven , fa:Mitote .
+
+
+fa:DomesticationConceptsCollection a skos:Collection ;
+    rdfs:label      "Domestication Concepts"@en ;
+    skos:prefLabel  "Domestication Concepts"@en ;
+    skos:definition "Concepts related to the conditioning of human beings into the dream of the planet."@en ;
+    skos:member     fa:Domestication , fa:BookOfLaw ,
+                    fa:BeliefSystem , fa:PunishmentAndReward .
+
+
+fa:LiberationPracticesCollection a skos:Collection ;
+    rdfs:label      "Liberation Practices and Concepts"@en ;
+    skos:prefLabel  "Liberation Practices and Concepts"@en ;
+    skos:definition "Practices and inner stances by which a person moves toward personal freedom."@en ;
+    skos:member     fa:Awareness , fa:BreakingAgreements , fa:Forgiveness ,
+                    fa:InitiationOfTheDead , fa:Impeccability , fa:Faith ,
+                    fa:UnconditionalLove .
+
+
+fa:WordRelatedCollection a skos:Collection ;
+    rdfs:label      "Concepts Related to the Word"@en ;
+    skos:prefLabel  "Concepts Related to the Word"@en ;
+    skos:definition "Concepts gathered around the creative and destructive power of human speech."@en ;
+    skos:member     fa:Word , fa:Impeccability , fa:WordAsBlackMagic ,
+                    fa:Gossip , fa:BeImpeccableWithYourWord .
