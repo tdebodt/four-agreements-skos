@@ -123,7 +123,24 @@ fa:VoieDeLaLibertePersonnelle a skos:Concept ;
     skos:topConceptOf fa:Schema ;
     skos:inScheme     fa:Schema ;
     skos:narrower     fa:TroisMaitrises ,
-                      fa:Impeccabilite .
+                      fa:Impeccabilite ,
+                      fa:Conscience ,
+                      fa:RompreLesAccords ,
+                      fa:Pardon ,
+                      fa:InitiationDesMorts ,
+                      fa:Recapitulation ,
+                      fa:CuisineMagique ,
+                      fa:ChasseurEgoiste ,
+                      fa:ChasseurAdroit ,
+                      fa:PisteDeLAmour ,
+                      fa:PisteDeLaPeur ,
+                      fa:Verite ,
+                      fa:PerceptionDirecte ,
+                      fa:Foi ,
+                      fa:PouvoirPersonnel ,
+                      fa:Amour ,
+                      fa:LibertePersonnelle ,
+                      fa:ReveDuParadis .
 
 
 #################################################################
@@ -1010,4 +1027,280 @@ fa:ReveDeLEnfer a skos:Concept ;
     skos:related    fa:ReveDuParadis ,
                     fa:Peur ,
                     fa:PoisonsEmotionnels ;
+    skos:inScheme   fa:Schema .
+
+
+#################################################################
+#  VOIE DE LA LIBERTÉ PERSONNELLE — narrower of fa:VoieDeLaLibertePersonnelle
+#################################################################
+
+fa:Conscience a skos:Concept ;
+    skos:prefLabel  "Conscience"@fr ,
+                    "Awareness"@en ,
+                    "Conciencia"@es ;
+    skos:altLabel   "Vision"@fr ,
+                    "Conscious Awareness"@en ;
+    skos:definition "Capacité de percevoir directement la réalité, sans le filtre du rêve domestiqué — premier pas du chemin toltèque vers la liberté personnelle."@fr ,
+                    "Capacity to perceive reality directly, without the filter of the domesticated dream — the first step on the Toltec path toward personal freedom."@en ;
+    skos:example    "Surprendre une supposition en train de se former, avant qu'elle ne se durcisse en jugement."@fr ,
+                    "Catching an assumption mid-formation, before it hardens into a judgment."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 8" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:related    fa:MaitriseDeLaConscience ;
+    skos:inScheme   fa:Schema .
+
+
+fa:RompreLesAccords a skos:Concept ;
+    skos:prefLabel  "Rompre les anciens accords"@fr ,
+                    "Breaking Old Agreements"@en ,
+                    "Romper los viejos acuerdos"@es ;
+    skos:altLabel   "Dissoudre les accords"@fr ,
+                    "Dissolving Agreements"@en ;
+    skos:definition "Dissolution délibérée des accords fondés sur la peur adoptés lors de la domestication, libérant le pouvoir personnel qu'ils avaient capté chez l'individu."@fr ,
+                    "Deliberate dissolution of fear-based agreements adopted during domestication, releasing the personal power they had captured within the individual."@en ;
+    skos:example    "Reconnaître l'accord « je ne suis pas digne d'être aimé » puis refuser de le renouveler à chaque occasion."@fr ,
+                    "Recognizing the agreement 'I am not worthy of being loved' and refusing to renew it at each occasion."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 8" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:related    fa:MaitriseDeLaTransformation ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Pardon a skos:Concept ;
+    skos:prefLabel  "Pardon"@fr ,
+                    "Forgiveness"@en ,
+                    "Perdón"@es ;
+    skos:definition "Acte de relâcher les blessures émotionnelles et les ressentiments envers soi-même et autrui — reconnu par Ruiz comme essentiel à la guérison du parasite intérieur."@fr ,
+                    "Act of releasing emotional wounds and resentments toward oneself and others — recognized by Ruiz as essential to healing the inner parasite."@en ;
+    skos:example    "Pardonner la domestication d'un parent permet de cesser de la reproduire intérieurement contre soi."@fr ,
+                    "Forgiving a parent's domestication enables one to stop reproducing it inwardly against oneself."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:related    fa:BlessuresEmotionnelles ;
+    skos:inScheme   fa:Schema .
+
+
+fa:InitiationDesMorts a skos:Concept ;
+    skos:prefLabel  "Initiation des morts"@fr ,
+                    "Initiation of the Dead"@en ,
+                    "Iniciación de los muertos"@es ;
+    skos:altLabel   "Mort comme maître"@fr ,
+                    "Death as Teacher"@en ;
+    skos:definition "Pratique contemplative toltèque consistant à vivre comme si l'ancien moi était mort, permettant à un nouveau moi de naître libre des accords passés."@fr ,
+                    "Toltec contemplative practice in which one lives as if the old self had died, allowing a new self to be born free of past agreements."@en ;
+    skos:example    "Méditer sur sa propre mort jusqu'à ce que les futilités de l'importance personnelle perdent leur emprise."@fr ,
+                    "Meditating on one's own death until the trivialities of personal importance lose their grip."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 8" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Recapitulation a skos:Concept ;
+    skos:prefLabel  "Récapitulation"@fr ,
+                    "Recapitulation"@en ,
+                    "Recapitulación"@es ;
+    skos:altLabel   "Récapitulation toltèque"@fr ,
+                    "Toltec Recapitulation"@en ;
+    skos:definition "Pratique toltèque traditionnelle consistant à revisiter sa vie en pleine conscience pour récupérer l'énergie laissée dans les blessures et les accords anciens."@fr ,
+                    "Traditional Toltec practice of revisiting one's life in full awareness to retrieve the energy left in old wounds and agreements."@en ;
+    skos:example    "Se remémorer chaque relation passée avec attention pour reconnaître les accords qui s'y sont noués."@fr ,
+                    "Carefully recalling each past relationship to recognize the agreements that became woven into it."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999 (lignée toltèque)" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:related    fa:Pardon ;
+    skos:inScheme   fa:Schema .
+
+
+fa:CuisineMagique a skos:Concept ;
+    skos:prefLabel  "Cuisine magique"@fr ,
+                    "Magical Kitchen"@en ,
+                    "Cocina mágica"@es ;
+    skos:definition "Métaphore de Ruiz : celui qui possède une cuisine débordante de nourriture n'a pas besoin d'accepter de mauvaises pizzas pour survivre — image de l'amour-propre intérieur."@fr ,
+                    "Ruiz's metaphor: one who owns a kitchen overflowing with food has no need to accept bad pizzas to survive — image of inner self-love."@en ;
+    skos:example    "Refuser une relation toxique parce qu'on est déjà rassasié de l'amour qu'on se porte à soi-même."@fr ,
+                    "Refusing a toxic relationship because one is already filled with the love one feels for oneself."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999, ch. 1" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:inScheme   fa:Schema .
+
+
+fa:ChasseurEgoiste a skos:Concept ;
+    skos:prefLabel  "Chasseur égoïste"@fr ,
+                    "Selfish Hunter"@en ,
+                    "Cazador egoísta"@es ;
+    skos:definition "Figure de La Maîtrise de l'amour : celui qui cherche à prendre l'amour à autrui pour combler son propre vide intérieur, perdant la proie aussi vite qu'il la capture."@fr ,
+                    "Figure from The Mastery of Love: one who seeks to take love from others to fill their own inner void, losing the prey as quickly as they capture it."@en ;
+    skos:example    "Exiger qu'un partenaire comble son propre manque finit par l'épuiser puis par le faire fuir."@fr ,
+                    "Demanding that a partner fill one's own lack ends up exhausting them and then driving them away."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:related    fa:ChasseurAdroit ,
+                    fa:CuisineMagique ;
+    skos:inScheme   fa:Schema .
+
+
+fa:ChasseurAdroit a skos:Concept ;
+    skos:prefLabel  "Chasseur adroit"@fr ,
+                    "Skillful Hunter"@en ,
+                    "Cazador hábil"@es ;
+    skos:altLabel   "Chasseur habile"@fr ,
+                    "Wise Hunter"@en ;
+    skos:definition "Figure complémentaire du chasseur égoïste : celui qui aime parce qu'il est déjà rempli, et qui n'a donc pas besoin de prendre quoi que ce soit à autrui."@fr ,
+                    "Complementary figure to the selfish hunter: one who loves because they are already filled, and therefore has no need to take anything from others."@en ;
+    skos:example    "Aimer son enfant sans attendre qu'il accomplisse les rêves frustrés de son parent."@fr ,
+                    "Loving one's child without expecting them to accomplish the parent's frustrated dreams."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:inScheme   fa:Schema .
+
+
+fa:PisteDeLAmour a skos:Concept ;
+    skos:prefLabel  "Piste de l'amour"@fr ,
+                    "Track of Love"@en ,
+                    "Pista del amor"@es ;
+    skos:definition "Voie offerte par l'amour dans La Maîtrise de l'amour : choisir à chaque moment d'agir depuis la confiance et la générosité plutôt que depuis la peur."@fr ,
+                    "Path offered by love in The Mastery of Love: choosing at every moment to act from trust and generosity rather than from fear."@en ;
+    skos:example    "Répondre à un proche en colère par l'écoute plutôt que par l'attaque place la rencontre sur cette piste."@fr ,
+                    "Responding to an angry loved one with listening rather than attack places the encounter on this track."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:related    fa:PisteDeLaPeur ,
+                    fa:Amour ;
+    skos:inScheme   fa:Schema .
+
+
+fa:PisteDeLaPeur a skos:Concept ;
+    skos:prefLabel  "Piste de la peur"@fr ,
+                    "Track of Fear"@en ,
+                    "Pista del miedo"@es ;
+    skos:definition "Voie alternative à celle de l'amour : agir à partir de la peur, du contrôle et de la défense, alimentant le drame et la souffrance dans la relation."@fr ,
+                    "Alternative path to that of love: acting from fear, control and defense, fueling drama and suffering in the relationship."@en ;
+    skos:example    "Tenir un journal des reproches contre son partenaire pour s'en servir ultérieurement maintient sur cette piste."@fr ,
+                    "Keeping a journal of grievances against one's partner for later use keeps one on this track."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:related    fa:Peur ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Verite a skos:Concept ;
+    skos:prefLabel  "Vérité"@fr ,
+                    "Truth"@en ,
+                    "Verdad"@es ;
+    skos:altLabel   "Vérité directe"@fr ,
+                    "Direct Truth"@en ;
+    skos:definition "Ce qui est, perçu sans le filtre des symboles, des accords et des récits humains ; pour Ruiz, accessible seulement par la perception directe et le scepticisme."@fr ,
+                    "What is, perceived without the filter of symbols, agreements, and human stories; for Ruiz, accessible only through direct perception and skepticism."@en ;
+    skos:example    "Goûter une fraise pour ce qu'elle est, avant que la pensée ne la qualifie de bonne ou de mauvaise."@fr ,
+                    "Tasting a strawberry for what it is, before thought labels it good or bad."@en ;
+    dct:source      "Ruiz, La Voix de la connaissance, 2004" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:related    fa:PerceptionDirecte ;
+    skos:inScheme   fa:Schema .
+
+
+fa:PerceptionDirecte a skos:Concept ;
+    skos:prefLabel  "Perception directe"@fr ,
+                    "Direct Perception"@en ,
+                    "Percepción directa"@es ;
+    skos:altLabel   "Perception sans filtre"@fr ,
+                    "Unfiltered Perception"@en ;
+    skos:definition "Mode de connaissance ouvert par les enseignements toltèques : voir ce qui est sans l'intermédiaire des symboles ni des récits du conteur intérieur."@fr ,
+                    "Mode of knowing opened by Toltec teaching: seeing what is without the mediation of symbols or the stories of the inner storyteller."@en ;
+    skos:example    "Regarder un coucher de soleil sans aussitôt vouloir le décrire ou le partager."@fr ,
+                    "Watching a sunset without immediately wanting to describe or share it."@en ;
+    dct:source      "Ruiz, La Voix de la connaissance, 2004" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:related    fa:Conscience ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Foi a skos:Concept ;
+    skos:prefLabel  "Foi"@fr ,
+                    "Faith"@en ,
+                    "Fe"@es ;
+    skos:definition "Pouvoir de la croyance qui ancre les accords en place ; reconquise sur les accords limitants, elle peut être redirigée vers des accords qui affirment la vie."@fr ,
+                    "The power of belief that anchors agreements in place; reclaimed from limiting agreements, it can be redirected toward life-affirming agreements."@en ;
+    skos:example    "Choisir consciemment de croire en sa propre dignité au lieu de croire les vieux verdicts du Juge."@fr ,
+                    "Consciously choosing to believe in one's own dignity instead of believing the Judge's old verdicts."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:inScheme   fa:Schema .
+
+
+fa:PouvoirPersonnel a skos:Concept ;
+    skos:prefLabel  "Pouvoir personnel"@fr ,
+                    "Personal Power"@en ,
+                    "Poder personal"@es ;
+    skos:altLabel   "Énergie personnelle"@fr ,
+                    "Personal Energy"@en ;
+    skos:definition "Énergie vivante de l'individu, captée par les accords limitants et libérée à mesure que l'on rompt ceux-ci pour s'engager sur la voie de la liberté."@fr ,
+                    "The individual's living energy, captured by limiting agreements and released as one breaks them to engage on the path to freedom."@en ;
+    skos:example    "Retrouver l'élan créatif après avoir renoncé à l'accord « je ne suis pas assez doué pour cela »."@fr ,
+                    "Recovering creative momentum after relinquishing the agreement 'I am not gifted enough for this'."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:related    fa:RompreLesAccords ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Amour a skos:Concept ;
+    skos:prefLabel  "Amour"@fr ,
+                    "Love"@en ,
+                    "Amor"@es ;
+    skos:definition "Dans l'enseignement toltèque, orientation fondamentale de la vie, opposée à la peur et identifiée à l'intention selon Don Miguel Ruiz."@fr ,
+                    "In Toltec teaching, the fundamental orientation of life, opposed to fear and identified with intent according to Don Miguel Ruiz."@en ;
+    skos:example    "Parler à un enfant en colère depuis l'amour plutôt que depuis l'irritation transforme la rencontre."@fr ,
+                    "Speaking to an angry child from love rather than from irritation transforms the encounter."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:narrower   fa:AmourInconditionnel ;
+    skos:related    fa:Intention ;
+    skos:inScheme   fa:Schema .
+
+
+fa:AmourInconditionnel a skos:Concept ;
+    skos:prefLabel  "Amour inconditionnel"@fr ,
+                    "Unconditional Love"@en ,
+                    "Amor incondicional"@es ;
+    skos:altLabel   "Amour pur"@fr ,
+                    "Pure Love"@en ;
+    skos:definition "Amour offert sans attente, sans jugement et sans condition — dans l'enseignement toltèque, identifié à l'intention et à la vie elle-même."@fr ,
+                    "Love offered without expectation, judgment, or condition — in Toltec teaching, identified with intent and with life itself."@en ;
+    skos:example    "Aimer un proche sans exiger qu'il change pour mériter cet amour."@fr ,
+                    "Loving a close person without demanding that they change to deserve that love."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:Amour ;
+    skos:related    fa:MaitriseDeLAmour ;
+    skos:inScheme   fa:Schema .
+
+
+fa:LibertePersonnelle a skos:Concept ;
+    skos:prefLabel  "Liberté personnelle"@fr ,
+                    "Personal Freedom"@en ,
+                    "Libertad personal"@es ;
+    skos:altLabel   "Liberté intérieure"@fr ,
+                    "Inner Freedom"@en ;
+    skos:definition "État d'existence affranchi des dictats du parasite et des accords limitants de la domestication ; but final de la pratique des cinq accords selon Ruiz."@fr ,
+                    "State of existence freed from the dictates of the parasite and the limiting agreements of domestication; the ultimate goal of practicing the five agreements per Ruiz."@en ;
+    skos:example    "La capacité de choisir sa réponse aux événements plutôt que de réagir depuis la peur héritée."@fr ,
+                    "The capacity to choose one's response to events rather than reacting from inherited fear."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 8" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:inScheme   fa:Schema .
+
+
+fa:ReveDuParadis a skos:Concept ;
+    skos:prefLabel  "Rêve du paradis"@fr ,
+                    "Dream of Heaven"@en ,
+                    "Sueño del paraíso"@es ;
+    skos:altLabel   "Paradis sur Terre"@fr ,
+                    "Heaven on Earth"@en ;
+    skos:definition "État de vie enraciné dans l'amour, la joie et la liberté — fruit de la rupture des accords domestiqués et de la pratique vivante des cinq accords."@fr ,
+                    "State of life rooted in love, joy and freedom — the fruit of breaking domesticated agreements and the living practice of the five agreements."@en ;
+    skos:example    "Des relations où la différence peut s'exprimer sans crainte de punition ni rejet."@fr ,
+                    "Relationships where difference can be expressed without fear of punishment or rejection."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 8" ;
+    skos:broader    fa:VoieDeLaLibertePersonnelle ;
+    skos:related    fa:AmourInconditionnel ;
     skos:inScheme   fa:Schema .
