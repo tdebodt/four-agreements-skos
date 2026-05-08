@@ -85,7 +85,28 @@ fa:ConditionnementDeLEsprit a skos:Concept ;
                       "A household dominated by criticism, jealousy and chronic resentment illustrates a fully conditioned mind."@en ;
     dct:source        "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
     skos:topConceptOf fa:Schema ;
-    skos:inScheme     fa:Schema .
+    skos:inScheme     fa:Schema ;
+    skos:narrower     fa:ReveDeLaPlanete ,
+                      fa:RevePersonnel ,
+                      fa:Domestication ,
+                      fa:LivreDeLaLoi ,
+                      fa:SystemeDeCroyances ,
+                      fa:SystemePunitionRecompense ,
+                      fa:Mitote ,
+                      fa:VoixDeLaConnaissance ,
+                      fa:Conteur ,
+                      fa:Mensonge ,
+                      fa:Parasite ,
+                      fa:Juge ,
+                      fa:Victime ,
+                      fa:EspritBlesse ,
+                      fa:BlessuresEmotionnelles ,
+                      fa:PoisonsEmotionnels ,
+                      fa:Honte ,
+                      fa:Peur ,
+                      fa:AutoJugement ,
+                      fa:GuerreDuControle ,
+                      fa:ReveDeLEnfer .
 
 
 fa:VoieDeLaLibertePersonnelle a skos:Concept ;
@@ -578,4 +599,415 @@ fa:EcouteAuthentique a skos:Concept ;
                     "Understanding that a loved one's anger often hides a fear or an unexpressed need."@en ;
     dct:source      "Ruiz, Le Cinquième Accord, 2010" ;
     skos:broader    fa:CinquiemeAccord ;
+    skos:inScheme   fa:Schema .
+
+
+#################################################################
+#  CONDITIONNEMENT DE L'ESPRIT — narrower of fa:ConditionnementDeLEsprit
+#################################################################
+
+fa:ReveDeLaPlanete a skos:Concept ;
+    skos:prefLabel  "Rêve de la planète"@fr ,
+                    "Dream of the Planet"@en ,
+                    "Sueño del planeta"@es ;
+    skos:altLabel   "Rêve collectif"@fr ,
+                    "Collective Dream"@en ;
+    skos:definition "Hallucination collective de la société humaine — l'ensemble des règles, croyances, lois, religions, cultures et manières d'être que les humains partagent et renforcent mutuellement."@fr ,
+                    "The collective hallucination of human society — the totality of rules, beliefs, laws, religions, cultures and ways of being that humans share and mutually reinforce."@en ;
+    skos:example    "Les normes culturelles sur la beauté, la réussite, les rôles de genre ou l'argent."@fr ,
+                    "Cultural norms about beauty, success, gender roles, or money."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:inScheme   fa:Schema .
+
+
+fa:RevePersonnel a skos:Concept ;
+    skos:prefLabel  "Rêve personnel"@fr ,
+                    "Personal Dream"@en ,
+                    "Sueño personal"@es ;
+    skos:altLabel   "Rêve de l'individu"@fr ,
+                    "Dream of the Individual"@en ;
+    skos:definition "Perception individuelle de la réalité que chacun construit — un rêve personnel imbriqué dans le rêve plus vaste de la planète et nourri par lui."@fr ,
+                    "Individual perception of reality that each person constructs — a personal dream nested within the larger dream of the planet and nourished by it."@en ;
+    skos:example    "Deux frères élevés dans la même maison habitent pourtant des rêves personnels différents."@fr ,
+                    "Two brothers raised in the same house nonetheless inhabit different personal dreams."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:ReveDeLaPlanete ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Domestication a skos:Concept ;
+    skos:prefLabel  "Domestication"@fr ,
+                    "Domestication"@en ,
+                    "Domesticación"@es ;
+    skos:altLabel   "Dressage humain"@fr ,
+                    "Taming of Humans"@en ;
+    skos:definition "Processus par lequel les enfants sont conditionnés, à travers un système de punitions et de récompenses, à adopter les croyances et les accords de leur famille et de leur société."@fr ,
+                    "Process by which children are conditioned, through a system of punishments and rewards, to adopt the beliefs and agreements of their family and their society."@en ;
+    skos:example    "Un enfant qui apprend à chercher l'approbation pour éviter la punition finit par intérioriser le punisseur en lui."@fr ,
+                    "A child who learns to seek approval to avoid punishment ends up internalizing the punisher within."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:SystemePunitionRecompense ;
+    skos:inScheme   fa:Schema .
+
+
+fa:LivreDeLaLoi a skos:Concept ;
+    skos:prefLabel  "Livre de la Loi"@fr ,
+                    "Book of Law"@en ,
+                    "Libro de la Ley"@es ;
+    skos:altLabel   "Livre de la Loi intérieur"@fr ,
+                    "Inner Book of Law"@en ;
+    skos:definition "Code intérieur de croyances et de règles que chaque individu porte en lui ; ensemble des accords par lesquels il juge le monde et lui-même."@fr ,
+                    "Inner code of beliefs and rules that each individual carries within; the set of agreements by which they judge the world and themselves."@en ;
+    skos:example    "Une règle silencieuse comme « je ne dois jamais montrer ma faiblesse » façonne discrètement chaque relation."@fr ,
+                    "A silent rule such as 'I must never show weakness' quietly shapes every relationship."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:SystemeDeCroyances ,
+                    fa:Juge ;
+    skos:inScheme   fa:Schema .
+
+
+fa:SystemeDeCroyances a skos:Concept ;
+    skos:prefLabel  "Système de croyances"@fr ,
+                    "Belief System"@en ,
+                    "Sistema de creencias"@es ;
+    skos:definition "Ensemble des accords qu'un individu a acceptés comme vrais — substrat sur lequel le Juge et la Victime peuvent opérer dans l'esprit conditionné."@fr ,
+                    "Set of agreements an individual has accepted as true — the substrate on which the Judge and the Victim can operate within the conditioned mind."@en ;
+    skos:example    "Croire que l'on doit travailler dur pour mériter d'être heureux est un accord typique du système."@fr ,
+                    "Believing one must work hard to deserve happiness is a typical agreement of the system."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:LivreDeLaLoi ,
+                    fa:Domestication ,
+                    fa:Foi ;
+    skos:inScheme   fa:Schema .
+
+
+fa:SystemePunitionRecompense a skos:Concept ;
+    skos:prefLabel  "Système de punition et de récompense"@fr ,
+                    "Punishment and Reward System"@en ,
+                    "Sistema de castigo y recompensa"@es ;
+    skos:altLabel   "Bâton et carotte"@fr ,
+                    "Carrot and Stick"@en ;
+    skos:definition "Mécanisme dual par lequel les enfants sont domestiqués : punition pour la non-conformité et récompense pour la conformité aux attentes du rêve de la planète."@fr ,
+                    "Dual mechanism by which children are domesticated: punishment for nonconformity and reward for conformity to the expectations of the dream of the planet."@en ;
+    skos:example    "Un enfant félicité pour son obéissance et grondé pour son désaccord apprend à supprimer sa propre perception."@fr ,
+                    "A child praised for obedience and scolded for disagreement learns to suppress their own perception."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:Domestication ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Mitote a skos:Concept ;
+    skos:prefLabel  "Mitote"@fr ,
+                    "Mitote"@en ,
+                    "Mitote"@es ;
+    skos:altLabel   "Brouhaha mental"@fr ,
+                    "Mind Chatter"@en ;
+    skos:definition "Bruit chaotique de l'esprit humain, comparé par Ruiz à mille voix parlant en même temps sur une place de marché, et qui empêche la perception claire."@fr ,
+                    "Chaotic noise of the human mind, likened by Ruiz to a thousand voices speaking at once in a marketplace, which prevents clear perception."@en ;
+    skos:example    "L'incapacité à s'endormir parce que les pensées se bousculent en commentaires et anticipations."@fr ,
+                    "The inability to fall asleep because thoughts pile up in commentaries and anticipations."@en ;
+    skos:scopeNote  "Du nahuatl mitotl, « rassemblement bruyant »."@fr ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:Conscience ;
+    skos:inScheme   fa:Schema .
+
+
+fa:VoixDeLaConnaissance a skos:Concept ;
+    skos:prefLabel  "Voix de la connaissance"@fr ,
+                    "Voice of Knowledge"@en ,
+                    "Voz del conocimiento"@es ;
+    skos:altLabel   "Voix du Conteur"@fr ,
+                    "Voice of the Storyteller"@en ;
+    skos:definition "Narrateur intérieur qui ne cesse de parler dans la tête, raconte des histoires sur la réalité et confond ses récits avec la vérité elle-même."@fr ,
+                    "Inner narrator that ceaselessly speaks in the head, tells stories about reality, and mistakes its own stories for the truth itself."@en ;
+    skos:example    "Le commentaire ininterrompu qui interprète chaque silence d'autrui comme un rejet imaginaire."@fr ,
+                    "The uninterrupted commentary that interprets every silence of others as imagined rejection."@en ;
+    dct:source      "Ruiz, La Voix de la connaissance, 2004" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:Conteur ,
+                    fa:ArbreDeLaConnaissance ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Conteur a skos:Concept ;
+    skos:prefLabel  "Conteur intérieur"@fr ,
+                    "Inner Storyteller"@en ,
+                    "Narrador interno"@es ;
+    skos:altLabel   "Conteur"@fr ,
+                    "Storyteller"@en ;
+    skos:definition "Aspect du parasite qui invente sans cesse des récits pour expliquer ce qui arrive et préserver l'illusion d'une cohérence du moi domestiqué."@fr ,
+                    "Aspect of the parasite that ceaselessly invents stories to explain what happens and preserve the illusion of coherence of the domesticated self."@en ;
+    skos:example    "Inventer après coup les raisons de ses propres choix pour les faire paraître rationnels."@fr ,
+                    "Inventing after the fact the reasons for one's own choices to make them appear rational."@en ;
+    dct:source      "Ruiz, La Voix de la connaissance, 2004" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:VoixDeLaConnaissance ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Mensonge a skos:Concept ;
+    skos:prefLabel  "Mensonge"@fr ,
+                    "Lie"@en ,
+                    "Mentira"@es ;
+    skos:altLabel   "Fausseté"@fr ,
+                    "Falsehood"@en ;
+    skos:definition "Pour Ruiz, tout récit que la voix de la connaissance prend pour la vérité alors qu'il n'est qu'un symbole humain ; le mensonge est la matière du rêve de l'enfer."@fr ,
+                    "For Ruiz, every story the voice of knowledge takes for truth though it is merely a human symbol; lies are the substance of the dream of hell."@en ;
+    skos:example    "Croire que sa valeur dépend du regard d'autrui est l'un des mensonges les plus partagés."@fr ,
+                    "Believing one's worth depends on others' regard is one of the most shared lies."@en ;
+    dct:source      "Ruiz, La Voix de la connaissance, 2004" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:Verite ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Parasite a skos:Concept ;
+    skos:prefLabel  "Parasite"@fr ,
+                    "Parasite"@en ,
+                    "Parásito"@es ;
+    skos:altLabel   "Parasite intérieur"@fr ,
+                    "Inner Parasite"@en ;
+    skos:definition "Entité intérieure composite formée par le Juge, la Victime et le système de croyances ; elle se nourrit des émotions négatives et maintient l'esprit dans la souffrance."@fr ,
+                    "Composite inner entity formed by the Judge, the Victim and the belief system; it feeds on negative emotions and keeps the mind in suffering."@en ;
+    skos:example    "Le récit intérieur qui, après chaque erreur, recycle de vieilles blessures pour fabriquer une nouvelle attaque contre soi."@fr ,
+                    "The inner narrative that, after every mistake, recycles old wounds into a fresh self-attack."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:Juge ,
+                    fa:Victime ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Juge a skos:Concept ;
+    skos:prefLabel  "Le Juge"@fr ,
+                    "The Judge"@en ,
+                    "El Juez"@es ;
+    skos:altLabel   "Juge intérieur"@fr ,
+                    "Inner Critic"@en ;
+    skos:definition "Voix intériorisée qui évalue, condamne et punit constamment soi-même et les autres selon les règles inscrites dans le Livre de la Loi personnel."@fr ,
+                    "Internalized voice that constantly evaluates, condemns and punishes oneself and others according to the rules inscribed in the personal Book of Law."@en ;
+    skos:example    "Le commentaire intérieur incessant qui répète « tu aurais dû savoir » après une petite erreur."@fr ,
+                    "The relentless inner commentary that repeats 'you should have known' after a small mistake."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:Victime ,
+                    fa:AutoJugement ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Victime a skos:Concept ;
+    skos:prefLabel  "La Victime"@fr ,
+                    "The Victim"@en ,
+                    "La Víctima"@es ;
+    skos:altLabel   "Victime intérieure"@fr ,
+                    "Inner Victim"@en ;
+    skos:definition "Aspect du soi qui accepte le blâme, la souffrance et la honte distribués par le Juge, en se sentant perpétuellement indigne ou « pas assez bien »."@fr ,
+                    "Aspect of self that accepts the blame, suffering and shame distributed by the Judge, feeling perpetually unworthy or 'not good enough'."@en ;
+    skos:example    "Le sentiment chronique de ne pas mériter le bonheur, même quand il est offert."@fr ,
+                    "The chronic feeling of not deserving happiness, even when it is offered."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:Honte ;
+    skos:inScheme   fa:Schema .
+
+
+fa:EspritBlesse a skos:Concept ;
+    skos:prefLabel  "Esprit blessé"@fr ,
+                    "Wounded Mind"@en ,
+                    "Mente herida"@es ;
+    skos:altLabel   "Esprit infecté"@fr ,
+                    "Infected Mind"@en ;
+    skos:definition "Métaphore médicale de Ruiz : l'esprit humain est infecté par le poison émotionnel, et toute relation devient un terrain où ces blessures se touchent et s'irritent."@fr ,
+                    "Ruiz's medical metaphor: the human mind is infected with emotional poison, and every relationship becomes a terrain where these wounds touch and irritate one another."@en ;
+    skos:example    "Une dispute violente surgit souvent quand deux blessures non guéries se rencontrent par mégarde."@fr ,
+                    "A violent argument often arises when two unhealed wounds inadvertently meet."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:BlessuresEmotionnelles ;
+    skos:inScheme   fa:Schema .
+
+
+fa:BlessuresEmotionnelles a skos:Concept ;
+    skos:prefLabel  "Blessures émotionnelles"@fr ,
+                    "Emotional Wounds"@en ,
+                    "Heridas emocionales"@es ;
+    skos:definition "Plaies psychiques héritées de la domestication et entretenues par le poison émotionnel ; chaque blessure non guérie sert de point d'entrée au parasite."@fr ,
+                    "Psychic wounds inherited from domestication and sustained by emotional poison; each unhealed wound serves as an entry point for the parasite."@en ;
+    skos:example    "Une humiliation d'enfance peut se rouvrir face à toute remarque qui en évoque la moindre teinte."@fr ,
+                    "A childhood humiliation can reopen at any remark that evokes the slightest shade of it."@en ;
+    dct:source      "Ruiz, La Maîtrise de l'amour, 1999" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:inScheme   fa:Schema .
+
+
+fa:PoisonsEmotionnels a skos:Concept ;
+    skos:prefLabel  "Poisons émotionnels"@fr ,
+                    "Emotional Poisons"@en ,
+                    "Veneno emocional"@es ;
+    skos:altLabel   "Venin émotionnel"@fr ,
+                    "Emotional Venom"@en ;
+    skos:definition "Émotions négatives — colère, jalousie, envie, tristesse, haine — dont se nourrit le parasite et que les humains se transmettent en se « jetant des sorts »."@fr ,
+                    "Negative emotions — anger, jealousy, envy, sadness, hate — that the parasite feeds on and that humans transmit to one another by 'casting spells'."@en ;
+    skos:example    "Une remarque venimeuse blesse autrui et l'« infecte » du même poison qu'il propagera à son tour."@fr ,
+                    "A venomous remark wounds another and 'infects' them with the same poison they will spread in turn."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:narrower   fa:Colere ,
+                    fa:Jalousie ,
+                    fa:Envie ,
+                    fa:Tristesse ,
+                    fa:Haine ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Colere a skos:Concept ;
+    skos:prefLabel  "Colère"@fr ,
+                    "Anger"@en ,
+                    "Ira"@es ;
+    skos:definition "Poison émotionnel naissant de la peur, de la frustration ou des attentes insatisfaites, qui pousse à attaquer soi-même ou autrui."@fr ,
+                    "Emotional poison arising from fear, frustration or unmet expectations, which prompts one to attack oneself or others."@en ;
+    skos:example    "Crier sur son entourage à cause d'un retard de transport extériorise la colère sur des innocents."@fr ,
+                    "Yelling at one's family because of a delayed transport externalizes anger onto innocents."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:PoisonsEmotionnels ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Jalousie a skos:Concept ;
+    skos:prefLabel  "Jalousie"@fr ,
+                    "Jealousy"@en ,
+                    "Celos"@es ;
+    skos:definition "Poison émotionnel enraciné dans la peur de la perte, qui empoisonne les relations en cherchant à contrôler ce que l'autre éprouve ou possède."@fr ,
+                    "Emotional poison rooted in fear of loss, which poisons relationships by seeking to control what the other feels or possesses."@en ;
+    skos:example    "Surveiller le téléphone de son partenaire pour se rassurer empoisonne lentement la confiance mutuelle."@fr ,
+                    "Surveilling a partner's phone for reassurance slowly poisons mutual trust."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:PoisonsEmotionnels ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Envie a skos:Concept ;
+    skos:prefLabel  "Envie"@fr ,
+                    "Envy"@en ,
+                    "Envidia"@es ;
+    skos:definition "Poison émotionnel enraciné dans la comparaison et le sentiment de manque personnel, qui voile la perception de ce qui est déjà donné dans sa propre vie."@fr ,
+                    "Emotional poison rooted in comparison and a sense of personal lack, which veils the perception of what is already given in one's own life."@en ;
+    skos:example    "Souffrir du succès d'un proche au point de ne plus voir les bénédictions présentes chez soi."@fr ,
+                    "Suffering from a friend's success to the point of no longer seeing the blessings present in one's own life."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:PoisonsEmotionnels ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Tristesse a skos:Concept ;
+    skos:prefLabel  "Tristesse"@fr ,
+                    "Sadness"@en ,
+                    "Tristeza"@es ;
+    skos:definition "Poison émotionnel souvent produit par les attentes non comblées et les suppositions tacites entretenues à propos d'autrui ou de soi-même au quotidien."@fr ,
+                    "Emotional poison often produced by unmet expectations and tacit assumptions held about others or oneself on a daily basis."@en ;
+    skos:example    "Se sentir abandonné après un événement parce qu'on s'était imaginé une réception différente."@fr ,
+                    "Feeling abandoned after an event because one had imagined a different reception."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:PoisonsEmotionnels ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Haine a skos:Concept ;
+    skos:prefLabel  "Haine"@fr ,
+                    "Hate"@en ,
+                    "Odio"@es ;
+    skos:definition "Poison émotionnel concentré ; pour Ruiz, accord soutenu de longue date par lequel un individu choisit de propager la peur et de refuser le pardon."@fr ,
+                    "Concentrated emotional poison; for Ruiz, a long-sustained agreement by which an individual chooses to spread fear and refuse forgiveness."@en ;
+    skos:example    "Maintenir un grief contre une famille rivale durant des décennies est un acte de haine entretenue."@fr ,
+                    "Maintaining a grievance against a rival family for decades is an act of sustained hate."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:PoisonsEmotionnels ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Honte a skos:Concept ;
+    skos:prefLabel  "Honte"@fr ,
+                    "Shame"@en ,
+                    "Vergüenza"@es ;
+    skos:altLabel   "Sentiment d'indignité"@fr ,
+                    "Sense of Unworthiness"@en ;
+    skos:definition "Sentiment chronique de la Victime d'être indigne ou « pas assez bien », tel que jugé par le Livre de la Loi intériorisé."@fr ,
+                    "Chronic feeling of the Victim of being unworthy or 'not good enough', as judged by the internalized Book of Law."@en ;
+    skos:example    "Rougir lorsqu'on est complimenté parce qu'on ne se croit pas digne du compliment reçu."@fr ,
+                    "Blushing when complimented because one does not believe oneself worthy of the compliment received."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:Juge ;
+    skos:inScheme   fa:Schema .
+
+
+fa:Peur a skos:Concept ;
+    skos:prefLabel  "Peur"@fr ,
+                    "Fear"@en ,
+                    "Miedo"@es ;
+    skos:definition "Émotion dominante du rêve de l'enfer ; dans l'enseignement toltèque, opposée à l'amour comme l'une des deux orientations fondamentales de la vie humaine."@fr ,
+                    "Dominant emotion of the dream of hell; in Toltec teaching, opposed to love as one of the two fundamental orientations of human life."@en ;
+    skos:example    "La peur d'être rejeté pousse souvent à dire ce qu'on croit qu'autrui veut entendre, plutôt que ce que l'on pense."@fr ,
+                    "Fear of rejection often pushes one to say what one thinks others want to hear, rather than what one thinks."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:Amour ;
+    skos:inScheme   fa:Schema .
+
+
+fa:AutoJugement a skos:Concept ;
+    skos:prefLabel  "Auto-jugement"@fr ,
+                    "Self-Judgment"@en ,
+                    "Autojuicio"@es ;
+    skos:altLabel   "Auto-punition"@fr ,
+                    "Self-Punishment"@en ;
+    skos:definition "Le Juge dirigé contre soi-même, souvent plus implacable que toute punition extérieure pour la même faute, perpétuant la souffrance de la Victime intérieure."@fr ,
+                    "The Judge turned against oneself, often more relentless than any external punishment for the same offense, perpetuating the suffering of the inner Victim."@en ;
+    skos:example    "Se rejouer mentalement une erreur professionnelle des semaines après sa résolution réelle."@fr ,
+                    "Mentally replaying a professional mistake for weeks after it has been actually resolved."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:Impeccabilite ;
+    skos:inScheme   fa:Schema .
+
+
+fa:GuerreDuControle a skos:Concept ;
+    skos:prefLabel  "Guerre du contrôle"@fr ,
+                    "War of Control"@en ,
+                    "Guerra del control"@es ;
+    skos:altLabel   "Guerre intérieure"@fr ,
+                    "Inner War"@en ;
+    skos:definition "Conflit intérieur permanent entre le parasite et le guerrier spirituel pour la direction et l'autorité sur la vie de la personne domestiquée."@fr ,
+                    "Permanent inner conflict between the parasite and the spiritual warrior over the direction and authority of the domesticated person's life."@en ;
+    skos:example    "L'envie de dire la vérité s'oppose à la peur d'être rejeté chaque fois qu'une question délicate surgit."@fr ,
+                    "The wish to speak the truth conflicts with the fear of rejection whenever a delicate question arises."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:GuerrierSpirituel ,
+                    fa:Parasite ;
+    skos:inScheme   fa:Schema .
+
+
+fa:ReveDeLEnfer a skos:Concept ;
+    skos:prefLabel  "Rêve de l'enfer"@fr ,
+                    "Dream of Hell"@en ,
+                    "Sueño del infierno"@es ;
+    skos:altLabel   "Enfer sur Terre"@fr ,
+                    "Hell on Earth"@en ;
+    skos:definition "État de vie dominé par la peur, la souffrance, le jugement, le drame et les poisons émotionnels — résultat d'un accord prolongé avec le parasite intérieur."@fr ,
+                    "State of life dominated by fear, suffering, judgment, drama and emotional poisons — the result of a sustained agreement with the inner parasite."@en ;
+    skos:example    "Un foyer dominé par la critique, la jalousie et le ressentiment chronique."@fr ,
+                    "A household dominated by criticism, jealousy and chronic resentment."@en ;
+    dct:source      "Ruiz, Les Quatre Accords toltèques, 1997, ch. 1" ;
+    skos:broader    fa:ConditionnementDeLEsprit ;
+    skos:related    fa:ReveDuParadis ,
+                    fa:Peur ,
+                    fa:PoisonsEmotionnels ;
     skos:inScheme   fa:Schema .
